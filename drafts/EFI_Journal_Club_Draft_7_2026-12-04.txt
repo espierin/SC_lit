@@ -1,0 +1,55 @@
+𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛
+Weekly literature highlights for the H&I community
+Edition 6 - 8 December 2026
+
+• 𝐏𝐎𝐏𝐔𝐋𝐀𝐓𝐈𝐎𝐍 𝐈𝐌𝐌𝐔𝐍𝐎𝐆𝐄𝐍𝐄𝐓𝐈𝐂𝐒
+An et al. - Korea10K integrates 10,239 whole genomes with multiomic and clinical health information as a Korean reference dataset. Genome Biology, 2026;27:375. (IF=9.2; JIF 2025).
+Online: 20 Nov 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+Among 9,000 unrelated Koreans, four HLA-A alleles accounted for nearly two-thirds of alleles.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+An ancestry-matched genomic reference supports population-aware HLA frequency research.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Short-read HLA calls and mixed healthy/disease recruitment frame interpretation.
+
+https://doi.org/10.1186/s13059-026-04321-6
+
+────────────────
+
+• 𝐀𝐍𝐓𝐈𝐆𝐄𝐍-𝐒𝐏𝐄𝐂𝐈𝐅𝐈𝐂 𝐓𝐎𝐋𝐄𝐑𝐀𝐍𝐂𝐄
+Tripathi et al. - CD8+ engineered Treg integrate regulatory and cytotoxic programs to mediate antigen-specific immunosuppression. Molecular Therapy - Nucleic Acids, 2026;37:103171. (IF=n.a.).
+Online: 03 Nov 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+HLA-A2-targeted CD8+ engineered Treg protected mice from xenogeneic GVHD; perforin loss reduced suppression at low cell ratios.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+The work separates regulatory and cytotoxic mechanisms in HLA-directed immune control.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Small xenogeneic cohorts leave human safety, persistence and efficacy unresolved.
+
+https://doi.org/10.1016/j.omtn.2026.103171
+
+────────────────
+
+From our Journal HLA Immune Response Genetics:
+• 𝐇𝐋𝐀 𝐆𝐄𝐍𝐎𝐓𝐘𝐏𝐈𝐍𝐆
+Cremin et al. - Benchmarking HLA Genotyping From Whole-Genome Sequencing Across Multiple Sequencing Technologies. HLA, 2026;108:e71070. (IF=5.9; JIF 2025).
+Online: 28 Nov 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+WGS with HLA*LA achieved approximately 93.5% two-field accuracy across eight loci, with similar results across platforms.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+The benchmark distinguishes platform agreement from typing accuracy and specimen effects.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+DQA1 accuracy was 77.1%; small donor numbers constrain generalisation.
+
+https://doi.org/10.1111/tan.71070
+
+#EFI #Scientific #Committee #Histocompatibility #Immunogenetics #JournalClub
