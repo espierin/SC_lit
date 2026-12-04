@@ -445,10 +445,105 @@
           }
         }
       ]
+    },
+    {
+      "id": 7,
+      "date": "2026-12-04",
+      "publicationDate": "2026-12-08",
+      "status": "draft",
+      "publicationNumber": 6,
+      "header": "𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛\nWeekly literature highlights for the H&I community\nEdition 6 - 8 December 2026",
+      "items": [
+        {
+          "id": "edition-7-0",
+          "doi": "https://doi.org/10.1186/s13059-026-04321-6",
+          "text": "• 𝐏𝐎𝐏𝐔𝐋𝐀𝐓𝐈𝐎𝐍 𝐈𝐌𝐌𝐔𝐍𝐎𝐆𝐄𝐍𝐄𝐓𝐈𝐂𝐒\nAn et al. - Korea10K integrates 10,239 whole genomes with multiomic and clinical health information as a Korean reference dataset. Genome Biology, 2026;27:375. (IF=9.2; JIF 2025).\nOnline: 20 Nov 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nAmong 9,000 unrelated Koreans, four HLA-A alleles accounted for nearly two-thirds of alleles.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nAn ancestry-matched genomic reference supports population-aware HLA frequency research.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nShort-read HLA calls and mixed healthy/disease recruitment frame interpretation.\n\nhttps://doi.org/10.1186/s13059-026-04321-6",
+          "evidence": {
+            "firstOnline": "2026-11-20",
+            "fullTextStatus": "partial",
+            "finding": "Among 9,000 unrelated Koreans, four HLA-A alleles accounted for nearly two-thirds of alleles.",
+            "limitation": "Short-read HLA calls and mixed healthy/disease recruitment frame interpretation.",
+            "selectionReason": "Large genomic resource with a directly reusable HLA summary, transparent methods and population comparisons; adds population immunogenetics without asserting clinical utility.",
+            "checkedAt": "2026-12-04T00:56:42.098Z",
+            "sources": [
+              {
+                "url": "https://link.springer.com/article/10.1186/s13059-026-04321-6",
+                "label": "Publisher original article, first-online history; cohort and variant QC, imputation benchmarking, HLA typing Methods, population Results and Fig. 3 caption, Discussion and data access. Epigenomic analyses and supplements not fully audited."
+              }
+            ],
+            "jif": {
+              "value": 9.2,
+              "year": 2025,
+              "source": "https://link.springer.com/journal/13059",
+              "accessedAt": "2026-12-04T00:56:42.098Z"
+            }
+          }
+        },
+        {
+          "id": "edition-7-1",
+          "doi": "https://doi.org/10.1016/j.omtn.2026.103171",
+          "text": "• 𝐀𝐍𝐓𝐈𝐆𝐄𝐍-𝐒𝐏𝐄𝐂𝐈𝐅𝐈𝐂 𝐓𝐎𝐋𝐄𝐑𝐀𝐍𝐂𝐄\nTripathi et al. - CD8+ engineered Treg integrate regulatory and cytotoxic programs to mediate antigen-specific immunosuppression. Molecular Therapy - Nucleic Acids, 2026;37:103171. (IF=n.a.).\nOnline: 03 Nov 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nHLA-A2-targeted CD8+ engineered Treg protected mice from xenogeneic GVHD; perforin loss reduced suppression at low cell ratios.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nThe work separates regulatory and cytotoxic mechanisms in HLA-directed immune control.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nSmall xenogeneic cohorts leave human safety, persistence and efficacy unresolved.\n\nhttps://doi.org/10.1016/j.omtn.2026.103171",
+          "evidence": {
+            "firstOnline": "2026-11-03",
+            "fullTextStatus": "read",
+            "finding": "HLA-A2-targeted CD8+ engineered Treg protected mice from xenogeneic GVHD; perforin loss reduced suppression at low cell ratios.",
+            "limitation": "Small xenogeneic cohorts leave human safety, persistence and efficacy unresolved.",
+            "selectionReason": "Original antigen-specific immune-regulation study with genetic perturbation and dose comparisons; primary category tolerance, not counted again as HSCT or cancer.",
+            "checkedAt": "2026-12-04T00:56:42.098Z",
+            "sources": [
+              {
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13813182/",
+                "label": "Published original journal article, electronic publication 3 November; main Results, Methods (editing, suppression/cytotoxicity assays, NSG experiments, RNA-seq, statistics), Figures 3, 4 and 6 captions and Discussion limitations read. Supplement not separately read."
+              },
+              {
+                "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13813182.1/PMC13813182.1.txt?md5=e6e1e2ba869835fa7be4f85b8e473f7c",
+                "label": "Complete versioned journal full text accessed; DOI/title/version matched."
+              }
+            ],
+            "jif": {
+              "value": null,
+              "year": null,
+              "source": "https://www.cell.com/molecular-therapy-family/nucleic-acids/home",
+              "accessedAt": "2026-12-04T00:56:42.098Z",
+              "verification": "Publisher home/about and ScienceDirect insights inaccessible; current JIF value and metric year not reliably verified."
+            }
+          }
+        },
+        {
+          "id": "edition-7-2",
+          "doi": "https://doi.org/10.1111/tan.71070",
+          "text": "From our Journal HLA Immune Response Genetics:\n• 𝐇𝐋𝐀 𝐆𝐄𝐍𝐎𝐓𝐘𝐏𝐈𝐍𝐆\nCremin et al. - Benchmarking HLA Genotyping From Whole-Genome Sequencing Across Multiple Sequencing Technologies. HLA, 2026;108:e71070. (IF=5.9; JIF 2025).\nOnline: 28 Nov 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nWGS with HLA*LA achieved approximately 93.5% two-field accuracy across eight loci, with similar results across platforms.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nThe benchmark distinguishes platform agreement from typing accuracy and specimen effects.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nDQA1 accuracy was 77.1%; small donor numbers constrain generalisation.\n\nhttps://doi.org/10.1111/tan.71070",
+          "evidence": {
+            "firstOnline": "2026-11-28",
+            "fullTextStatus": "abstract_only",
+            "finding": "WGS with HLA*LA achieved approximately 93.5% two-field accuracy across eight loci, with similar results across platforms.",
+            "limitation": "DQA1 accuracy was 77.1%; small donor numbers constrain generalisation.",
+            "selectionReason": "Substantial house-journal original benchmark across platforms, coverage and specimens; quantitative findings restricted to the detailed publisher abstract.",
+            "checkedAt": "2026-12-04T00:56:42.098Z",
+            "sources": [
+              {
+                "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/tan.71070",
+                "label": "Publisher original-article status, first-online date, detailed abstract and author list. Full-text request redirects to abstract; direct HTML returned 403. No methods/figure/supplement audit claimed."
+              },
+              {
+                "url": "https://api.crossref.org/works/10.1111/tan.71070",
+                "label": "Publisher-deposited first-online date, citation and complete abstract cross-checked."
+              }
+            ],
+            "jif": {
+              "value": 5.9,
+              "year": 2025,
+              "source": "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics",
+              "accessedAt": "2026-12-04T00:56:42.098Z",
+              "verification": "Official Wiley page explicitly labels 2025 Journal Impact Factor 5.9; used over conflicting third-party figures."
+            }
+          }
+        }
+      ]
     }
   ],
   "retiredDraftIds": [
     1
   ],
-  "nextInternalId": 7
+  "nextInternalId": 8
 }
