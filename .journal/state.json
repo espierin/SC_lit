@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-20T00:36:53.927Z",
+  "updatedAt": "2026-12-04T00:57:16.138Z",
   "coverage": {
-    "windowStart": "2026-10-09",
-    "windowEnd": "2026-11-20T00:36:53.927Z",
-    "scope": "42-day PubMed query returned 510 metadata records; targeted publisher searches and waiting-list review. Not an exhaustive systematic review. Two main selections rely on complete abstracts and verified full-journal article metadata because publisher PDFs were blocked.",
+    "windowStart": "2026-10-23",
+    "windowEnd": "2026-12-04T00:57:16.138Z",
+    "scope": "42-day broad PubMed screening plus 100 recent-entry metadata records, targeted full-journal candidates and retained waiting list. Not an exhaustive systematic review. Two main articles and one HLA original selected; HLA access is abstract-only, Korea10K relevant full-text sections reviewed, Treg main text read.",
     "settingsRevision": 7,
-    "scheduleMismatch": "Live desired query time 01:15; task trigger 01:00. Unchanged."
+    "schedule": "Friday search 01:00; separate handoff 01:15; Tuesday publication 06:00, Europe/Amsterdam. Unchanged."
   },
   "retrospectiveExclusions": [
     "10.1038/s41467-026-76184-1",
@@ -393,6 +393,107 @@
           "read": "Fig. 2 workflow and Fig. 4 validation (P23 n=2/3, additional epitopes n=1); Methods 4.2 DPA1 imputation and Discussion multiple-testing/LD limitations."
         }
       ]
+    },
+    {
+      "id": 6,
+      "date": "2026-11-27",
+      "publicationDate": "2026-12-01",
+      "publicationNumber": 5,
+      "status": "published",
+      "selection": [
+        {
+          "doi": "10.1186/s13073-026-01825-5",
+          "firstOnline": "2026-11-12",
+          "category": 3,
+          "section": "main",
+          "assessment": "Pan-HLA antigen presentation with cross-domain relevance. Author Pietro Crivello is an SC member, independent reviewer assessment is required.",
+          "access": "read",
+          "sources": [
+            "https://link.springer.com/article/10.1186/s13073-026-01825-5",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769151/"
+          ]
+        },
+        {
+          "doi": "10.1038/s41590-026-02705-1",
+          "firstOnline": "2026-11-23",
+          "category": 4,
+          "section": "main",
+          "assessment": "Mechanistic HLA-directed regulatory cell engineering; links transplantation, innate immunity and synthetic receptors.",
+          "access": "read",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792928/"
+          ]
+        },
+        {
+          "doi": "10.1093/gbe/evag267",
+          "firstOnline": "2026-10-22",
+          "category": 7,
+          "section": "main",
+          "assessment": "Substantial comparative curation with phylogeny-aware analyses; adds underrepresented evolution and reproductive immunogenetics, with eligibility expiring 3 December.",
+          "access": "read",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13756075/"
+          ]
+        },
+        {
+          "doi": "10.1111/tan.71098",
+          "firstOnline": "2026-11-23",
+          "category": 5,
+          "section": "HLA pick",
+          "assessment": "Substantive house-journal diagnostic modelling with unchanged-model external validation and explicit uncertainty.",
+          "access": "read",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13791305/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "date": "2026-12-04",
+      "publicationDate": "2026-12-08",
+      "publicationNumber": 6,
+      "status": "draft",
+      "selection": [
+        {
+          "doi": "10.1186/s13059-026-04321-6",
+          "firstOnline": "2026-11-20",
+          "expiry": "2027-01-01",
+          "category": 7,
+          "section": "main",
+          "assessment": "Large genomic resource with a directly reusable HLA summary, transparent methods and population comparisons; adds population immunogenetics without asserting clinical utility.",
+          "access": "partial",
+          "sources": [
+            "https://link.springer.com/article/10.1186/s13059-026-04321-6"
+          ]
+        },
+        {
+          "doi": "10.1016/j.omtn.2026.103171",
+          "firstOnline": "2026-11-03",
+          "expiry": "2026-12-15",
+          "category": 10,
+          "section": "main",
+          "assessment": "Original antigen-specific immune-regulation study with genetic perturbation and dose comparisons; primary category tolerance, not counted again as HSCT or cancer.",
+          "access": "read",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13813182/",
+            "https://pmc-oa-opendata.s3.amazonaws.com/PMC13813182.1/PMC13813182.1.txt?md5=e6e1e2ba869835fa7be4f85b8e473f7c"
+          ]
+        },
+        {
+          "doi": "10.1111/tan.71070",
+          "firstOnline": "2026-11-28",
+          "expiry": "2027-01-09",
+          "category": 5,
+          "section": "HLA pick",
+          "assessment": "Substantial house-journal original benchmark across platforms, coverage and specimens; quantitative findings restricted to the detailed publisher abstract.",
+          "access": "abstract_only",
+          "sources": [
+            "https://onlinelibrary.wiley.com/doi/abs/10.1111/tan.71070",
+            "https://api.crossref.org/works/10.1111/tan.71070"
+          ]
+        }
+      ]
     }
   ],
   "waiting": [
@@ -404,7 +505,8 @@
       "assessment": "MSIPep pipeline. Defer: need full methods/benchmarks and independent/functional validation assessment; accessible Springer extraction predominantly abstract and back matter.",
       "sources": [
         "https://link.springer.com/article/10.1186/s12864-026-13481-5"
-      ]
+      ],
+      "status": "expired"
     },
     {
       "doi": "10.3389/fgene.2026.1959391",
@@ -414,14 +516,16 @@
       "assessment": "NGS hybrid-capture validation framework; defer for ranking of original validation evidence vs general framework and laboratory-topic overlap.",
       "sources": [
         "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1959391/full"
-      ]
+      ],
+      "status": "expired"
     },
     {
       "doi": "10.3390/cells15201914",
       "firstOnline": "2026-10-21",
       "expiry": "2026-12-02",
       "category": 3,
-      "reason": "Deferred: full publisher text unavailable in this run; avoid overloading antigen-presentation topics; verify methods and first-online publisher record before ranking against the remaining queue."
+      "reason": "Deferred: full publisher text unavailable in this run; avoid overloading antigen-presentation topics; verify methods and first-online publisher record before ranking against the remaining queue.",
+      "status": "expired"
     },
     {
       "doi": "10.1111/tan.70966",
@@ -444,7 +548,8 @@
       "sources": [
         "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1960786/full"
       ],
-      "checkedAt": "2026-11-13T00:22:02.841Z"
+      "checkedAt": "2026-11-13T00:22:02.841Z",
+      "status": "expired"
     },
     {
       "doi": "10.3389/fgene.2026.1948784",
@@ -552,6 +657,25 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/43038104/"
       ]
+    },
+    {
+      "doi": "10.1172/jci.insight.200665",
+      "firstOnlineProvisional": "2026-12-01",
+      "category": 8,
+      "reason": "PubMed abstract screened, MR1-dependent activation in UC; direct publisher full text 503 and PMC lookup empty. Retain for methods review, including TCR-independent recognition.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43117780/"
+      ],
+      "checkedAt": "2026-12-04T00:57:16.138Z"
+    },
+    {
+      "doi": "10.7554/eLife.105580",
+      "category": 5,
+      "reason": "Version history includes earlier reviewed-preprint versions and 2025 copyright. November 2026 issue/index date alone cannot establish first eligible full journal publication; defer until version/first-publication status resolved.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43096153/"
+      ],
+      "checkedAt": "2026-12-04T00:57:16.138Z"
     }
   ],
   "screenedOut": [
@@ -595,8 +719,8 @@
     "status": "Full 2026 oral/poster collection not fully accessible; qualitative ten-domain scope retained. No exact percentages or unverified abstract counts used.",
     "countMethod": "Count only individually verified oral/poster abstracts, grouped by primary subject, once full collection accessible; session headings are not abstract counts.",
     "balance": "First live edition: HSCT 1; population genetics 1; diagnostics 1 separate house-journal pick. No artificial quotas; future six-edition balance should prioritize underrepresented categories only among strong eligible candidates.",
-    "lastCheckedAt": "2026-11-20T00:36:53.927Z",
-    "latestAccess": "Publisher full-HTML request again redirects to abstract-only EFI 2026 landing page. No full oral/poster counts possible."
+    "lastCheckedAt": "2026-12-04T00:57:16.138Z",
+    "latestAccess": "Publisher full-HTML route again redirects to abstract-only landing page; no complete oral/poster counts verified."
   },
   "topicBalance": {
     "drafts": [
@@ -642,15 +766,36 @@
           1,
           5
         ]
+      },
+      {
+        "publicationNumber": 4,
+        "internalId": 5,
+        "date": "2026-11-24",
+        "categories": [
+          2,
+          9,
+          3
+        ]
+      },
+      {
+        "publicationNumber": 5,
+        "internalId": 6,
+        "date": "2026-12-01",
+        "categories": [
+          3,
+          4,
+          7,
+          5
+        ]
       }
     ],
-    "nextPriority": "Population diversity, reproductive/tolerance and externally validated laboratory/clinical implementation work remain priorities; no lowered quality threshold.",
+    "nextPriority": "Maintain six-edition breadth with attention to strong laboratory diagnostics outside the house journal and remaining underrepresented domains; no quotas or reduced threshold.",
     "latestDraft": {
-      "id": 5,
+      "id": 7,
       "categories": [
-        2,
-        9,
-        3
+        7,
+        10,
+        5
       ]
     }
   },
@@ -662,13 +807,6 @@
       "source": "https://www.nature.com/ncomms/journal-impact",
       "verification": "Publisher indexed metrics checked 30 October 2026",
       "use": "Secondary reach/selectivity context only."
-    },
-    {
-      "journal": "HLA",
-      "jif": null,
-      "year": null,
-      "source": "https://onlinelibrary.wiley.com/journal/20592310",
-      "verification": "Value displayed without reliably verified metric year; no numerical weight assigned."
     },
     {
       "journal": "Scientific Data",
@@ -693,6 +831,32 @@
       "source": "https://www.hematology.org/resources/publications",
       "verification": "ASH publisher current JIF/data year checked 20 November 2026. Older 2025 editorial refers to earlier release.",
       "use": "Context only. Other selected journal year-specific primary JIF not verified; no numerical weighting."
+    },
+    {
+      "journal": "Genome Biology",
+      "value": 9.2,
+      "year": 2025,
+      "source": "https://link.springer.com/journal/13059",
+      "accessedAt": "2026-12-04T00:56:42.098Z",
+      "use": "Context only; no selection or ranking effect."
+    },
+    {
+      "journal": "Molecular Therapy - Nucleic Acids",
+      "value": null,
+      "year": null,
+      "source": "https://www.cell.com/molecular-therapy-family/nucleic-acids/home",
+      "accessedAt": "2026-12-04T00:56:42.098Z",
+      "verification": "Publisher home/about and ScienceDirect insights inaccessible; current JIF value and metric year not reliably verified.",
+      "use": "Context only; no selection or ranking effect."
+    },
+    {
+      "journal": "HLA",
+      "value": 5.9,
+      "year": 2025,
+      "source": "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics",
+      "accessedAt": "2026-12-04T00:56:42.098Z",
+      "verification": "Official Wiley page explicitly labels 2025 Journal Impact Factor 5.9; used over conflicting third-party figures.",
+      "use": "Context only; no selection or ranking effect."
     }
   ]
 }
