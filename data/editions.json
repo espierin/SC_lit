@@ -540,10 +540,128 @@
           }
         }
       ]
+    },
+    {
+      "id": 8,
+      "date": "2026-12-11",
+      "publicationDate": "2026-12-15",
+      "status": "draft",
+      "publicationNumber": 7,
+      "header": "𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛\nWeekly literature highlights for the H&I community\nEdition 7 - 15 December 2026",
+      "items": [
+        {
+          "id": "edition-8-0",
+          "doi": "https://doi.org/10.1016/j.humimm.2026.112133",
+          "text": "• 𝐒𝐀𝐁 𝐈𝐍𝐓𝐄𝐑𝐅𝐄𝐑𝐄𝐍𝐂𝐄\nSchiavo et al. - In the blink of an eye: rapid, one-minute heat pre-treatment of sera eliminates complement mediated interference in single antigen bead HLA antibody testing. Human Immunology, online 2026:112133.\nOnline: 04 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nOne-minute heating at 56°C prevented complement interference in eight sera, with less background than 30-minute heating.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nThis separates rapid complement inactivation from prolonged serum heating.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nEight interference-positive sera provide preliminary analytical evidence.\n\nhttps://doi.org/10.1016/j.humimm.2026.112133",
+          "evidence": {
+            "firstOnline": "2026-12-04",
+            "fullTextStatus": "abstract_only",
+            "finding": "One-minute heating at 56°C prevented complement interference in eight sera, with less background than 30-minute heating.",
+            "limitation": "Eight interference-positive sera provide preliminary analytical evidence.",
+            "selectionReason": "Compared with established 30-minute heat treatment or EDTA, the specific addition is a paired 1-minute comparison plus C3d deposition measurements, not the discovery of complement interference. Detailed publisher-supplied abstract reports 2% residual complement activity at 1 minute and matched IgG-SAB results for eight sera. Reviewer check required: full Methods, assay platform and temperature equilibration, serum inclusion/selection, background statistics and preservation of weak antibody/epitope reactivity; no routine implementation recommendation. Human Immunology identity: Elsevier, ISSN 0198-8859/1879-1166. Journal metric: Not verified; publisher journal and insights pages inaccessible on 2026-12-11. Online date comes from PubMed electronic ArticleDate; Crossref January 2027 issue does not reset first-online eligibility.",
+            "checkedAt": "2026-12-11T00:27:34.880Z",
+            "sources": [
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43138765/",
+                "label": "Publisher-supplied complete abstract, electronic ArticleDate 4 December 2026, original journal-article record; no full-text access."
+              },
+              {
+                "url": "https://www.sciencedirect.com/science/article/pii/S0198885926004799",
+                "label": "Primary publisher article identity/PII; direct HTML/PDF unavailable (403)."
+              },
+              {
+                "url": "https://www.sciencedirect.com/journal/human-immunology/about/insights",
+                "label": "Human Immunology official metric lookup attempted 2026-12-11; unavailable, no verified JIF/year."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-8-1",
+          "doi": "https://doi.org/10.1016/j.jtct.2026.11.062",
+          "text": "• 𝐇𝐒𝐂𝐓 𝐌𝐀𝐓𝐂𝐇𝐈𝐍𝐆\nYoshinaga et al. - Clinical impact of individual HLA-C eplet mismatches in unrelated bone marrow transplantation. Transplantation and Cellular Therapy, 2026.\nOnline: 04 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nIn 10,648 transplants, HLA-C eplet mismatch was associated with adverse outcomes, but individual-eplet signals weakened after accounting for correlated mismatches.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt tests eplet identity beyond mismatch burden.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nRetrospective associations do not establish independent eplet effects.\n\nhttps://doi.org/10.1016/j.jtct.2026.11.062",
+          "evidence": {
+            "firstOnline": "2026-12-04",
+            "fullTextStatus": "abstract_only",
+            "finding": "In 10,648 transplants, HLA-C eplet mismatch was associated with adverse outcomes, but individual-eplet signals weakened after accounting for correlated mismatches.",
+            "limitation": "Retrospective associations do not establish independent eplet effects.",
+            "selectionReason": "Specific addition beyond established HLA-C mismatch risk: within-EMM comparisons of frequent eplets, with follow-up adjustment for co-occurring eplets/allele combinations. Total burden was not predictive within the EMM group; the data do not establish independently causal eplets or a donor-selection rule. Reviewer check required: primary full Methods/supplement, contemporary prophylaxis/era effects, missing typing and model specification, multiple-testing handling and full conditional analyses. Complete publisher-supplied PubMed abstract read; publisher HTML 403. Electronic date verified in PubMed. Journal identity: Elsevier/ASTCT, ISSN 2666-6367. JIF contextual only, not selection evidence.",
+            "checkedAt": "2026-12-11T00:27:34.880Z",
+            "sources": [
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43139176/",
+                "label": "Complete structured publisher abstract: cohort inclusion, 9,329 matched/1,096 EMM/223 non-EMM, outcomes, individual-eplet adjustment and conclusions; electronic ArticleDate 4 December 2026."
+              },
+              {
+                "url": "https://www.astctjournal.org/article/S2666-6367(26)00958-9/fulltext",
+                "label": "Publisher full-text attempt 403; full Methods and figures not read."
+              },
+              {
+                "url": "https://www.astctjournal.org/",
+                "label": "Transplantation and Cellular Therapy official Journal Insights: JIF 4.7, metric year 2025 (JCR 2025, Clarivate 2026); checked 2026-12-11."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-8-2",
+          "doi": "https://doi.org/10.1126/sciadv.aei4559",
+          "text": "• 𝐀𝐔𝐓𝐎𝐈𝐌𝐌𝐔𝐍𝐄 𝐓-𝐂𝐄𝐋𝐋 𝐓𝐀𝐑𝐆𝐄𝐓𝐈𝐍𝐆\nYao et al. - Autoreactive T cell engagers: A precision immunotherapy for antigen-specific elimination of pathogenic T cells in type 1 diabetes. Science Advances, 2026;12:eaei4559.\nOnline: 04 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nSoluble pHLA/anti-CD3 engagers depleted engineered autoreactive T cells and protected islets in experimental diabetes models.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt extends pHLA-guided targeting to a soluble protein format.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nSelected TCR clones and an acute mouse model limit generalisation.\n\nhttps://doi.org/10.1126/sciadv.aei4559",
+          "evidence": {
+            "firstOnline": "2026-12-04",
+            "fullTextStatus": "partial",
+            "finding": "Soluble pHLA/anti-CD3 engagers depleted engineered autoreactive T cells and protected islets in experimental diabetes models.",
+            "limitation": "Selected TCR clones and an acute mouse model limit generalisation.",
+            "selectionReason": "Introduction and Discussion compare existing pMHC-toxin, nanoparticle and pMHC-CAR strategies; this study adds soluble pHLA/anti-CD3 targeting, not the first antigen-specific T-cell depletion. Results Fig. 1/Table 1 show native versus higher-affinity altered peptide ligands; Fig. 4 islet co-cultures use TCR-engineered cells, not a polyclonal patient cohort. Fig. 5 and rapid-onset T1D Methods: irradiated female NOD recipients, activated 8.3 cells plus BALB/c splenocytes, n=6/7, observation to day 21. Relevant main sections read, not complete supplement or independent reproduction. Reviewer check required: off-target repertoire breadth, physiological endogenous-TCR densities, durable spontaneous disease and safety; do not extend clone-selectivity to validated human therapy. Journal identity: Science Advances, AAAS, eISSN 2375-2548. Journal metric: Not verified; official AAAS metrics page redirected to Cookie Absent on 2026-12-11. Secondary reported values not substituted.",
+            "checkedAt": "2026-12-11T00:27:34.880Z",
+            "sources": [
+              {
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13837856/",
+                "label": "Published journal version 1, DOI/title/date matched; Introduction, selected Results and Figures 1, 4, 5 captions, Table 1, Discussion, relevant protein/cell/mouse Methods and Statistics."
+              },
+              {
+                "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13837856.1/PMC13837856.1.txt?md5=caea4ca6a71c838880f5bab3c5578eec",
+                "label": "Complete versioned main text opened; sections above actually examined. Supplement not read."
+              },
+              {
+                "url": "https://www.science.org/content/page/journal-metrics",
+                "label": "Science Advances official JIF/value-year lookup 2026-12-11: cookie wall; Not verified."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-8-3",
+          "doi": "https://doi.org/10.1111/tan.71143",
+          "text": "From our Journal HLA Immune Response Genetics:\n• 𝐀𝐍𝐓𝐈𝐁𝐎𝐃𝐘 𝐄𝐏𝐈𝐓𝐎𝐏𝐄𝐒\nMorris et al. - Defining a New Serological Split of DQA1*01: The Use of Engineered Variants to Identify Essential Regions of Antigenicity. HLA, 2026;108:e71143.\nOnline: 06 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nEngineered DQA1 variants implicated 41R in one serum's reactivity, while 41R alone did not explain specificity.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nFunctional binding can depend on surrounding residues.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nOne clinical serum and manufacturer-linked assays constrain generalisation.\n\nhttps://doi.org/10.1111/tan.71143",
+          "evidence": {
+            "firstOnline": "2026-12-06",
+            "fullTextStatus": "abstract_only",
+            "finding": "Engineered DQA1 variants implicated 41R in one serum's reactivity, while 41R alone did not explain specificity.",
+            "limitation": "One clinical serum and manufacturer-linked assays constrain generalisation.",
+            "selectionReason": "Beyond shared-eplet/sequence inference, the detailed abstract reports engineered-variant testing distinguishing 41R from proposed 129Q130S in one DQA1*01 split; 41R also occurs in non-reactive alleles, so it is not sufficient. Spatial contacts predicted by AminoAcid3D are hypotheses, not experimentally established additional contacts. Reviewer check required: full variant design/expression controls, bead antigen integrity, serum clonality, surrogate crossmatch results and independent assay evidence. Authors include assay manufacturer personnel. Compared with accessible HLA 71140 full Methods (computational peptide/electrostatic clustering without new T-cell validation), selected for direct antigen perturbation evidence. Journal identity: Wiley, HLA, ISSN 2059-2302/2059-2310. JIF is context only.",
+            "checkedAt": "2026-12-11T00:27:34.880Z",
+            "sources": [
+              {
+                "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/tan.71143",
+                "label": "Original-article status, first-online 6 December 2026, complete detailed abstract, authors/affiliations; full-text request redirects to abstract."
+              },
+              {
+                "url": "https://api.crossref.org/works/10.1111/tan.71143",
+                "label": "Publisher-deposited first-online date, original title and citation metadata."
+              },
+              {
+                "url": "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics",
+                "label": "HLA official Journal Metrics: JIF 5.9, metric year 2025, checked 2026-12-11."
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "retiredDraftIds": [
     1
   ],
-  "nextInternalId": 8
+  "nextInternalId": 9
 }
