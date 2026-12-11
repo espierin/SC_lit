@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:57:16.138Z",
+  "updatedAt": "2026-12-11T00:28:10.303Z",
   "coverage": {
-    "windowStart": "2026-10-23",
-    "windowEnd": "2026-12-04T00:57:16.138Z",
-    "scope": "42-day broad PubMed screening plus 100 recent-entry metadata records, targeted full-journal candidates and retained waiting list. Not an exhaustive systematic review. Two main articles and one HLA original selected; HLA access is abstract-only, Korea10K relevant full-text sections reviewed, Treg main text read.",
+    "windowStart": "2026-10-30",
+    "windowEnd": "2026-12-11T00:28:10.303Z",
+    "scope": "42-day broad PubMed query with latest 100 publication metadata summaries, targeted full-journal candidates and eligibility review of retained waiting list. Not an exhaustive systematic review. Three main articles and one HLA original selected. Access limitations and explicit novelty/Reviewer check required notes are in each evidence card.",
     "settingsRevision": 7,
     "schedule": "Friday search 01:00; separate handoff 01:15; Tuesday publication 06:00, Europe/Amsterdam. Unchanged."
   },
@@ -494,6 +494,71 @@
           ]
         }
       ]
+    },
+    {
+      "id": 8,
+      "date": "2026-12-11",
+      "publicationDate": "2026-12-15",
+      "publicationNumber": 7,
+      "status": "draft",
+      "selection": [
+        {
+          "doi": "10.1016/j.humimm.2026.112133",
+          "firstOnline": "2026-12-04",
+          "expiry": "2027-01-15",
+          "category": 5,
+          "section": "main",
+          "assessment": "Compared with established 30-minute heat treatment or EDTA, the specific addition is a paired 1-minute comparison plus C3d deposition measurements, not the discovery of complement interference. Detailed publisher-supplied abstract reports 2% residual complement activity at 1 minute and matched IgG-SAB results for eight sera. Reviewer check required: full Methods, assay platform and temperature equilibration, serum inclusion/selection, background statistics and preservation of weak antibody/epitope reactivity; no routine implementation recommendation. Human Immunology identity: Elsevier, ISSN 0198-8859/1879-1166. Journal metric: Not verified; publisher journal and insights pages inaccessible on 2026-12-11. Online date comes from PubMed electronic ArticleDate; Crossref January 2027 issue does not reset first-online eligibility.",
+          "access": "abstract_only",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/43138765/",
+            "https://www.sciencedirect.com/science/article/pii/S0198885926004799",
+            "https://www.sciencedirect.com/journal/human-immunology/about/insights"
+          ]
+        },
+        {
+          "doi": "10.1016/j.jtct.2026.11.062",
+          "firstOnline": "2026-12-04",
+          "expiry": "2027-01-15",
+          "category": 2,
+          "section": "main",
+          "assessment": "Specific addition beyond established HLA-C mismatch risk: within-EMM comparisons of frequent eplets, with follow-up adjustment for co-occurring eplets/allele combinations. Total burden was not predictive within the EMM group; the data do not establish independently causal eplets or a donor-selection rule. Reviewer check required: primary full Methods/supplement, contemporary prophylaxis/era effects, missing typing and model specification, multiple-testing handling and full conditional analyses. Complete publisher-supplied PubMed abstract read; publisher HTML 403. Electronic date verified in PubMed. Journal identity: Elsevier/ASTCT, ISSN 2666-6367. JIF contextual only, not selection evidence.",
+          "access": "abstract_only",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/43139176/",
+            "https://www.astctjournal.org/article/S2666-6367(26)00958-9/fulltext",
+            "https://www.astctjournal.org/"
+          ]
+        },
+        {
+          "doi": "10.1126/sciadv.aei4559",
+          "firstOnline": "2026-12-04",
+          "expiry": "2027-01-15",
+          "category": 8,
+          "section": "main",
+          "assessment": "Introduction and Discussion compare existing pMHC-toxin, nanoparticle and pMHC-CAR strategies; this study adds soluble pHLA/anti-CD3 targeting, not the first antigen-specific T-cell depletion. Results Fig. 1/Table 1 show native versus higher-affinity altered peptide ligands; Fig. 4 islet co-cultures use TCR-engineered cells, not a polyclonal patient cohort. Fig. 5 and rapid-onset T1D Methods: irradiated female NOD recipients, activated 8.3 cells plus BALB/c splenocytes, n=6/7, observation to day 21. Relevant main sections read, not complete supplement or independent reproduction. Reviewer check required: off-target repertoire breadth, physiological endogenous-TCR densities, durable spontaneous disease and safety; do not extend clone-selectivity to validated human therapy. Journal identity: Science Advances, AAAS, eISSN 2375-2548. Journal metric: Not verified; official AAAS metrics page redirected to Cookie Absent on 2026-12-11. Secondary reported values not substituted.",
+          "access": "partial",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13837856/",
+            "https://pmc-oa-opendata.s3.amazonaws.com/PMC13837856.1/PMC13837856.1.txt?md5=caea4ca6a71c838880f5bab3c5578eec",
+            "https://www.science.org/content/page/journal-metrics"
+          ]
+        },
+        {
+          "doi": "10.1111/tan.71143",
+          "firstOnline": "2026-12-06",
+          "expiry": "2027-01-17",
+          "category": 5,
+          "section": "HLA pick",
+          "assessment": "Beyond shared-eplet/sequence inference, the detailed abstract reports engineered-variant testing distinguishing 41R from proposed 129Q130S in one DQA1*01 split; 41R also occurs in non-reactive alleles, so it is not sufficient. Spatial contacts predicted by AminoAcid3D are hypotheses, not experimentally established additional contacts. Reviewer check required: full variant design/expression controls, bead antigen integrity, serum clonality, surrogate crossmatch results and independent assay evidence. Authors include assay manufacturer personnel. Compared with accessible HLA 71140 full Methods (computational peptide/electrostatic clustering without new T-cell validation), selected for direct antigen perturbation evidence. Journal identity: Wiley, HLA, ISSN 2059-2302/2059-2310. JIF is context only.",
+          "access": "abstract_only",
+          "sources": [
+            "https://onlinelibrary.wiley.com/doi/abs/10.1111/tan.71143",
+            "https://api.crossref.org/works/10.1111/tan.71143",
+            "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics"
+          ]
+        }
+      ]
     }
   ],
   "waiting": [
@@ -537,7 +602,8 @@
         "https://pubmed.ncbi.nlm.nih.gov/42924468/",
         "https://api.crossref.org/works/10.1111/tan.70966"
       ],
-      "checkedAt": "2026-11-13T00:22:02.841Z"
+      "checkedAt": "2026-11-13T00:22:02.841Z",
+      "status": "expired"
     },
     {
       "doi": "10.3389/fgene.2026.1960786",
@@ -583,7 +649,8 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/42934405/"
       ],
-      "provisionalExpiry": "2026-12-07"
+      "provisionalExpiry": "2026-12-07",
+      "status": "expired"
     },
     {
       "doi": "10.1126/sciadv.aef5674",
@@ -614,7 +681,8 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/42944636/"
       ],
-      "provisionalExpiry": "2026-12-08"
+      "provisionalExpiry": "2026-12-08",
+      "status": "expired"
     },
     {
       "doi": "10.1053/j.gastro.2026.09.017",
@@ -676,6 +744,27 @@
         "https://pubmed.ncbi.nlm.nih.gov/43096153/"
       ],
       "checkedAt": "2026-12-04T00:57:16.138Z"
+    },
+    {
+      "doi": "10.1016/j.jbc.2026.113816",
+      "firstOnlineProvisional": "2026-12-04",
+      "category": 3,
+      "reason": "PubMed title/metadata screened: structural autoreactive TCR cross-reactivity in T1D; PMC lookup empty. Retain for full methods and novelty comparison; no duplicate with ARTE study assumed.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43139169/"
+      ],
+      "checkedAt": "2026-12-11T00:28:10.303Z"
+    },
+    {
+      "doi": "10.1111/tan.71140",
+      "firstOnline": "2026-11-30",
+      "expiry": "2027-01-11",
+      "category": 8,
+      "reason": "Full-text Methods 2.1-2.4 and Results 3.1-3.3 examined. Computational conservation/structural-electrostatic comparison using existing epitopes, no new functional T-cell validation established; selected house article has direct engineered-antigen perturbation. Retain only for new experimental evidence, not inferred cross-reactivity.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817583/"
+      ],
+      "checkedAt": "2026-12-11T00:28:10.303Z"
     }
   ],
   "screenedOut": [
@@ -719,7 +808,7 @@
     "status": "Full 2026 oral/poster collection not fully accessible; qualitative ten-domain scope retained. No exact percentages or unverified abstract counts used.",
     "countMethod": "Count only individually verified oral/poster abstracts, grouped by primary subject, once full collection accessible; session headings are not abstract counts.",
     "balance": "First live edition: HSCT 1; population genetics 1; diagnostics 1 separate house-journal pick. No artificial quotas; future six-edition balance should prioritize underrepresented categories only among strong eligible candidates.",
-    "lastCheckedAt": "2026-12-04T00:57:16.138Z",
+    "lastCheckedAt": "2026-12-11T00:28:10.303Z",
     "latestAccess": "Publisher full-HTML route again redirects to abstract-only landing page; no complete oral/poster counts verified."
   },
   "topicBalance": {
@@ -787,14 +876,25 @@
           7,
           5
         ]
+      },
+      {
+        "publicationNumber": 6,
+        "internalId": 7,
+        "date": "2026-12-08",
+        "categories": [
+          7,
+          10,
+          5
+        ]
       }
     ],
-    "nextPriority": "Maintain six-edition breadth with attention to strong laboratory diagnostics outside the house journal and remaining underrepresented domains; no quotas or reduced threshold.",
+    "nextPriority": "Maintain six-edition breadth with attention to strong solid-organ, infectious immunogenetics and methods studies; no equal-number quotas and no reduced threshold.",
     "latestDraft": {
-      "id": 7,
+      "id": 8,
       "categories": [
-        7,
-        10,
+        5,
+        2,
+        8,
         5
       ]
     }
