@@ -1,0 +1,72 @@
+𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛
+Weekly literature highlights for the H&I community
+Edition 7 - 15 December 2026
+
+• 𝐒𝐀𝐁 𝐈𝐍𝐓𝐄𝐑𝐅𝐄𝐑𝐄𝐍𝐂𝐄
+Schiavo et al. - In the blink of an eye: rapid, one-minute heat pre-treatment of sera eliminates complement mediated interference in single antigen bead HLA antibody testing. Human Immunology, online 2026:112133.
+Online: 04 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+One-minute heating at 56°C prevented complement interference in eight sera, with less background than 30-minute heating.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+This separates rapid complement inactivation from prolonged serum heating.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Eight interference-positive sera provide preliminary analytical evidence.
+
+https://doi.org/10.1016/j.humimm.2026.112133
+
+────────────────
+
+• 𝐇𝐒𝐂𝐓 𝐌𝐀𝐓𝐂𝐇𝐈𝐍𝐆
+Yoshinaga et al. - Clinical impact of individual HLA-C eplet mismatches in unrelated bone marrow transplantation. Transplantation and Cellular Therapy, 2026.
+Online: 04 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+In 10,648 transplants, HLA-C eplet mismatch was associated with adverse outcomes, but individual-eplet signals weakened after accounting for correlated mismatches.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It tests eplet identity beyond mismatch burden.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Retrospective associations do not establish independent eplet effects.
+
+https://doi.org/10.1016/j.jtct.2026.11.062
+
+────────────────
+
+• 𝐀𝐔𝐓𝐎𝐈𝐌𝐌𝐔𝐍𝐄 𝐓-𝐂𝐄𝐋𝐋 𝐓𝐀𝐑𝐆𝐄𝐓𝐈𝐍𝐆
+Yao et al. - Autoreactive T cell engagers: A precision immunotherapy for antigen-specific elimination of pathogenic T cells in type 1 diabetes. Science Advances, 2026;12:eaei4559.
+Online: 04 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+Soluble pHLA/anti-CD3 engagers depleted engineered autoreactive T cells and protected islets in experimental diabetes models.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It extends pHLA-guided targeting to a soluble protein format.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Selected TCR clones and an acute mouse model limit generalisation.
+
+https://doi.org/10.1126/sciadv.aei4559
+
+────────────────
+
+From our Journal HLA Immune Response Genetics:
+• 𝐀𝐍𝐓𝐈𝐁𝐎𝐃𝐘 𝐄𝐏𝐈𝐓𝐎𝐏𝐄𝐒
+Morris et al. - Defining a New Serological Split of DQA1*01: The Use of Engineered Variants to Identify Essential Regions of Antigenicity. HLA, 2026;108:e71143.
+Online: 06 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+Engineered DQA1 variants implicated 41R in one serum's reactivity, while 41R alone did not explain specificity.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+Functional binding can depend on surrounding residues.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+One clinical serum and manufacturer-linked assays constrain generalisation.
+
+https://doi.org/10.1111/tan.71143
+
+#EFI #Scientific #Committee #Histocompatibility #Immunogenetics #JournalClub
