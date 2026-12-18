@@ -1,0 +1,72 @@
+𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛
+Weekly literature highlights for the H&I community
+Edition 8 - 22 December 2026
+
+• 𝐒𝐎𝐋𝐈𝐃 𝐎𝐑𝐆𝐀𝐍 𝐓𝐑𝐀𝐍𝐒𝐏𝐋𝐀𝐍𝐓𝐀𝐓𝐈𝐎𝐍
+Gitelman et al. - Molecular HLA incompatibility and antibody-mediated-rejection: nested case-control studies from multicenter cohorts. Frontiers in Immunology, 2026;17:1986910.
+Online: 02 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+Antibody-verified eplet burden tracked AMR in 98 matched pairs, with temporal reassessment in 35 pairs.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It tests molecular mismatch definitions beyond conventional HLA matching.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Small validation subsets leave thresholds and individual-eplet effects uncertain.
+
+https://doi.org/10.3389/fimmu.2026.1986910
+
+────────────────
+
+• 𝐁𝐈𝐎𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐂𝐒
+Gabriel et al. - Prosit-PTM learns the unseen through data augmentation for PTM discovery. Nature Methods, 2026.
+Online: 11 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+Chemically informed augmentation improved prediction of unseen modifications and rescoring of modified HLA peptides.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It broadens peptide identification beyond modifications seen during training.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Improved spectral identification does not establish peptide immunogenicity.
+
+https://doi.org/10.1038/s41592-026-03392-4
+
+────────────────
+
+• 𝐀𝐍𝐓𝐈𝐆𝐄𝐍 𝐏𝐑𝐄𝐒𝐄𝐍𝐓𝐀𝐓𝐈𝐎𝐍
+Sandhu et al. - Restricted MHC-II membrane localization in Mycobacterium tuberculosis-infected M2-like macrophages limits CD4+ T cell activation. PLOS Pathogens, 2026;22:e1014858.
+Online: 17 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+IL-10 blockade or HERC5 knockdown restored HLA-DR replenishment and CD4+ responses in infected human macrophages.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+Surface HLA abundance alone can miss impaired antigen presentation.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Small ex vivo cohorts do not resolve the intracellular trafficking mechanism.
+
+https://doi.org/10.1371/journal.ppat.1014858
+
+────────────────
+
+From our Journal HLA Immune Response Genetics:
+• 𝐀𝐍𝐓𝐈𝐁𝐎𝐃𝐘 𝐈𝐍𝐓𝐄𝐑𝐏𝐑𝐄𝐓𝐀𝐓𝐈𝐎𝐍
+Usureau et al. - From Single Antigen MFI Values to cPRA Dynamics: An Open Web Tool Exploring Unacceptable HLA Antigens and Desensitisation Opportunities. HLA, 2026;108:e71151.
+Online: 11 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+cPRAdictor maps serial bead MFI values and explicit interpretation rules to cPRA across thresholds and time windows.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It makes the assumptions behind cPRA calculations inspectable.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Synthetic examples assess functionality, not rejection risk or clinical outcomes.
+
+https://doi.org/10.1111/tan.71151
+
+#EFI #Scientific #Committee #Histocompatibility #Immunogenetics #JournalClub
