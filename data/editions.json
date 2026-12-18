@@ -658,10 +658,132 @@
           }
         }
       ]
+    },
+    {
+      "id": 9,
+      "date": "2026-12-18",
+      "publicationDate": "2026-12-22",
+      "publicationNumber": 8,
+      "status": "draft",
+      "header": "𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛\nWeekly literature highlights for the H&I community\nEdition 8 - 22 December 2026",
+      "items": [
+        {
+          "id": "edition-9-0",
+          "text": "• 𝐒𝐎𝐋𝐈𝐃 𝐎𝐑𝐆𝐀𝐍 𝐓𝐑𝐀𝐍𝐒𝐏𝐋𝐀𝐍𝐓𝐀𝐓𝐈𝐎𝐍\nGitelman et al. - Molecular HLA incompatibility and antibody-mediated-rejection: nested case-control studies from multicenter cohorts. Frontiers in Immunology, 2026;17:1986910.\nOnline: 02 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nAntibody-verified eplet burden tracked AMR in 98 matched pairs, with temporal reassessment in 35 pairs.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt tests molecular mismatch definitions beyond conventional HLA matching.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nSmall validation subsets leave thresholds and individual-eplet effects uncertain.\n\nhttps://doi.org/10.3389/fimmu.2026.1986910",
+          "doi": "https://doi.org/10.3389/fimmu.2026.1986910",
+          "evidence": {
+            "firstOnline": "2026-12-02",
+            "fullTextStatus": "partial",
+            "finding": "Antibody-verified eplet burden tracked AMR in 98 matched pairs, with temporal reassessment in 35 pairs.",
+            "limitation": "Small validation subsets leave thresholds and individual-eplet effects uncertain.",
+            "selectionReason": "Adds NGS-resolved, antibody-verification-stratified burden analyses and temporal reassessment beyond established DR/DQ mismatch associations. Main Methods (case definitions, immunosuppression adjustment, splines and LASSO), Results Tables 5-6, Figures 4-5 captions and Discussion read. Validation class-II aOR per five eplets 1.61 (0.89-2.92); definite-AMR validation only 13 pairs, so this is not a validated clinical threshold. LASSO-selected eplets lack post-selection inference. Reviewer check required: supplemental sensitivity analyses and missing TacSD data; no allocation recommendation. Frontiers Media, Frontiers in Immunology, eISSN 1664-3224. JIF context only.",
+            "checkedAt": "2026-12-18T04:41:10.281448Z",
+            "sources": [
+              {
+                "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1986910/full",
+                "label": "Publisher full main HTML: Methods, Results, Tables 5-6, figure captions and Discussion; first published 2 December, distinct from acceptance 9 November."
+              },
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43201125/",
+                "label": "PubMed original journal article screening and DOI identity."
+              },
+              {
+                "url": "https://www.frontiersin.org/about/impact",
+                "label": "Frontiers in Immunology, JIF 7.0, metric year 2025, explicitly distinguished from 2026 release; checked 18 December 2026."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-9-1",
+          "text": "• 𝐁𝐈𝐎𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐓𝐈𝐂𝐒\nGabriel et al. - Prosit-PTM learns the unseen through data augmentation for PTM discovery. Nature Methods, 2026.\nOnline: 11 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nChemically informed augmentation improved prediction of unseen modifications and rescoring of modified HLA peptides.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt broadens peptide identification beyond modifications seen during training.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nImproved spectral identification does not establish peptide immunogenicity.\n\nhttps://doi.org/10.1038/s41592-026-03392-4",
+          "doi": "https://doi.org/10.1038/s41592-026-03392-4",
+          "evidence": {
+            "firstOnline": "2026-12-11",
+            "fullTextStatus": "partial",
+            "finding": "Chemically informed augmentation improved prediction of unseen modifications and rescoring of modified HLA peptides.",
+            "limitation": "Improved spectral identification does not establish peptide immunogenicity.",
+            "selectionReason": "Beyond prior Prosit and PTM-aware predictors, combines gain/loss chemical encoding with amino-acid substitution augmentation; held-out PTMs and retrained comparators test generalization. Main Results Fig. 3 benchmark text/caption, Fig. 4 localization, HLA Results/Fig. 5 caption, HLA database-search Methods and Discussion read. HLA analysis covers 34 residue-PTM combinations; reported 70% PSM gain versus baseline, 5.6% over comparator rescoring, with FAT10 exception. Gains are peptide-spectrum matches, not independently validated T-cell targets. Reviewer check required: complete supplementary error-control details and local-instrument transfer before laboratory use. Springer Nature, Nature Methods, ISSN 1548-7091/1548-7105.",
+            "checkedAt": "2026-12-18T04:41:10.281448Z",
+            "sources": [
+              {
+                "url": "https://www.nature.com/articles/s41592-026-03392-4.pdf",
+                "label": "Publisher PDF: first-online date, relevant Results, benchmark and HLA figure captions, search Methods, Discussion; supplementary data not completely audited."
+              },
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43173296/",
+                "label": "PubMed original journal article and electronic date."
+              },
+              {
+                "url": "https://www.nature.com/nmeth/journal-impact",
+                "label": "Nature Methods JIF 28.2, metric year 2025; official publisher metrics checked 18 December 2026."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-9-2",
+          "text": "• 𝐀𝐍𝐓𝐈𝐆𝐄𝐍 𝐏𝐑𝐄𝐒𝐄𝐍𝐓𝐀𝐓𝐈𝐎𝐍\nSandhu et al. - Restricted MHC-II membrane localization in Mycobacterium tuberculosis-infected M2-like macrophages limits CD4+ T cell activation. PLOS Pathogens, 2026;22:e1014858.\nOnline: 17 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nIL-10 blockade or HERC5 knockdown restored HLA-DR replenishment and CD4+ responses in infected human macrophages.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nSurface HLA abundance alone can miss impaired antigen presentation.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nSmall ex vivo cohorts do not resolve the intracellular trafficking mechanism.\n\nhttps://doi.org/10.1371/journal.ppat.1014858",
+          "doi": "https://doi.org/10.1371/journal.ppat.1014858",
+          "evidence": {
+            "firstOnline": "2026-12-17",
+            "fullTextStatus": "partial",
+            "finding": "IL-10 blockade or HERC5 knockdown restored HLA-DR replenishment and CD4+ responses in infected human macrophages.",
+            "limitation": "Small ex vivo cohorts do not resolve the intracellular trafficking mechanism.",
+            "selectionReason": "Prior work established poor recognition of infected M2-like macrophages and IL-10 effects. This adds HERC5 perturbation and a surface blockade/re-staining assay linking replenishment to MHC-II-dependent T-cell activation, rather than simply reduced HLA expression. Primary XML Results Fig. 1 and Figs. 4-6 captions, participant/MDM culture Methods and Discussion limitations read. Eleven evaluable blood volunteers and nine evaluable BAL volunteers were distinct cohorts; individual assays used smaller donor subsets. Re-staining cannot fully resolve synthesis/recycling/antibody-degradation effects. Reviewer check required: full supplemental controls and direct intracellular tracking; no therapeutic inference. PLOS, PLOS Pathogens, ISSN 1553-7366/1553-7374. Journal metric: Not verified; official publisher does not display a JIF and no directly accessible Clarivate title record was obtained on 18 December. Third-party figures not substituted.",
+            "checkedAt": "2026-12-18T04:41:10.281448Z",
+            "sources": [
+              {
+                "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014858",
+                "label": "Publisher original XML retrieved via article manuscript download: electronic date 17 December 2026, Methods, Results and relevant figure captions, Discussion limitations; complete supplements not audited."
+              },
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43204637/",
+                "label": "PubMed original journal article screening and electronic date."
+              },
+              {
+                "url": "https://journals.plos.org/plospathogens/s/journal-information",
+                "label": "Official journal identity and metrics policy checked 18 December 2026; current JIF value/year not available directly."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-9-3",
+          "text": "From our Journal HLA Immune Response Genetics:\n• 𝐀𝐍𝐓𝐈𝐁𝐎𝐃𝐘 𝐈𝐍𝐓𝐄𝐑𝐏𝐑𝐄𝐓𝐀𝐓𝐈𝐎𝐍\nUsureau et al. - From Single Antigen MFI Values to cPRA Dynamics: An Open Web Tool Exploring Unacceptable HLA Antigens and Desensitisation Opportunities. HLA, 2026;108:e71151.\nOnline: 11 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\ncPRAdictor maps serial bead MFI values and explicit interpretation rules to cPRA across thresholds and time windows.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt makes the assumptions behind cPRA calculations inspectable.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nSynthetic examples assess functionality, not rejection risk or clinical outcomes.\n\nhttps://doi.org/10.1111/tan.71151",
+          "doi": "https://doi.org/10.1111/tan.71151",
+          "evidence": {
+            "firstOnline": "2026-12-11",
+            "fullTextStatus": "partial",
+            "finding": "cPRAdictor maps serial bead MFI values and explicit interpretation rules to cPRA across thresholds and time windows.",
+            "limitation": "Synthetic examples assess functionality, not rejection risk or clinical outcomes.",
+            "selectionReason": "Adds traceable conversion from serial MFI patterns to unacceptable antigens and cPRA, whereas prior calculators begin with interpreted unacceptable-antigen lists. Distinct from the previously selected diluted-MFI prediction study. Primary PMC full main text Sections 2-4, Figs. 2-4 captions and Tables 1-2 read: Results explicitly use synthetic sera; prior 2418-candidate delisting cohort is cited context, not a validation cohort for this module. This is a research tool, not an IVD or a clinical risk predictor. Reviewer check required: independent software/output validation, local HLA reference-population and rule compatibility; no delisting recommendation. Wiley, HLA: Immune Response Genetics, ISSN 2059-2302/2059-2310. Journal metric: Not verified; official homepage reports 5.9 but current metric-year page returned 403, so year not assumed from older notes.",
+            "checkedAt": "2026-12-18T04:41:10.281448Z",
+            "sources": [
+              {
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856617/",
+                "label": "Primary journal full main text via current PMC version 1: original article, date, Methods Sections 2.3-2.7, Results, tables, figure captions and Discussion; supplements not fully tested."
+              },
+              {
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/tan.71151",
+                "label": "Canonical publisher DOI; direct full-text route inaccessible, identical PMC article identity verified."
+              },
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43168411/",
+                "label": "PubMed original article, author/title/DOI identity."
+              },
+              {
+                "url": "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics",
+                "label": "Wiley journal metric-year page inaccessible 18 December 2026; no current verified metric year recorded."
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "retiredDraftIds": [
     1
   ],
-  "nextInternalId": 9
+  "nextInternalId": 10
 }
