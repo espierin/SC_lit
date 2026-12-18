@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:28:10.303Z",
+  "updatedAt": "2026-12-18T04:41:10.281448Z",
   "coverage": {
-    "windowStart": "2026-10-30",
-    "windowEnd": "2026-12-11T00:28:10.303Z",
-    "scope": "42-day broad PubMed query with latest 100 publication metadata summaries, targeted full-journal candidates and eligibility review of retained waiting list. Not an exhaustive systematic review. Three main articles and one HLA original selected. Access limitations and explicit novelty/Reviewer check required notes are in each evidence card.",
-    "settingsRevision": 7,
+    "windowStart": "2026-11-06",
+    "windowEnd": "2026-12-18T04:41:10.281448Z",
+    "scope": "42-day PubMed title/metadata screening: broad latest 100, additional most-recent 80, targeted transplant 30, 150 earlier-window summaries, HLA latest 50 and retained waiting-list review. Not a systematic review. Three original main papers and one HLA research-tool article selected; evidence cards identify sections read and required reviewer checks. No preprints.",
+    "settingsRevision": 10,
     "schedule": "Friday search 01:00; separate handoff 01:15; Tuesday publication 06:00, Europe/Amsterdam. Unchanged."
   },
   "retrospectiveExclusions": [
@@ -559,6 +559,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": 9,
+      "date": "2026-12-18",
+      "publicationDate": "2026-12-22",
+      "publicationNumber": 8,
+      "status": "draft",
+      "selection": [
+        {
+          "doi": "10.3389/fimmu.2026.1986910",
+          "firstOnline": "2026-12-02",
+          "expiry": "2027-01-13",
+          "category": 1,
+          "section": "main",
+          "assessment": "Adds NGS-resolved, antibody-verification-stratified burden analyses and temporal reassessment beyond established DR/DQ mismatch associations. Main Methods (case definitions, immunosuppression adjustment, splines and LASSO), Results Tables 5-6, Figures 4-5 captions and Discussion read. Validation class-II aOR per five eplets 1.61 (0.89-2.92); definite-AMR validation only 13 pairs, so this is not a validated clinical threshold. LASSO-selected eplets lack post-selection inference. Reviewer check required: supplemental sensitivity analyses and missing TacSD data; no allocation recommendation. Frontiers Media, Frontiers in Immunology, eISSN 1664-3224. JIF context only.",
+          "access": "partial",
+          "sources": [
+            "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1986910/full",
+            "https://pubmed.ncbi.nlm.nih.gov/43201125/",
+            "https://www.frontiersin.org/about/impact"
+          ]
+        },
+        {
+          "doi": "10.1038/s41592-026-03392-4",
+          "firstOnline": "2026-12-11",
+          "expiry": "2027-01-22",
+          "category": 6,
+          "section": "main",
+          "assessment": "Beyond prior Prosit and PTM-aware predictors, combines gain/loss chemical encoding with amino-acid substitution augmentation; held-out PTMs and retrained comparators test generalization. Main Results Fig. 3 benchmark text/caption, Fig. 4 localization, HLA Results/Fig. 5 caption, HLA database-search Methods and Discussion read. HLA analysis covers 34 residue-PTM combinations; reported 70% PSM gain versus baseline, 5.6% over comparator rescoring, with FAT10 exception. Gains are peptide-spectrum matches, not independently validated T-cell targets. Reviewer check required: complete supplementary error-control details and local-instrument transfer before laboratory use. Springer Nature, Nature Methods, ISSN 1548-7091/1548-7105.",
+          "access": "partial",
+          "sources": [
+            "https://www.nature.com/articles/s41592-026-03392-4.pdf",
+            "https://pubmed.ncbi.nlm.nih.gov/43173296/",
+            "https://www.nature.com/nmeth/journal-impact"
+          ]
+        },
+        {
+          "doi": "10.1371/journal.ppat.1014858",
+          "firstOnline": "2026-12-17",
+          "expiry": "2027-01-28",
+          "category": 3,
+          "section": "main",
+          "assessment": "Prior work established poor recognition of infected M2-like macrophages and IL-10 effects. This adds HERC5 perturbation and a surface blockade/re-staining assay linking replenishment to MHC-II-dependent T-cell activation, rather than simply reduced HLA expression. Primary XML Results Fig. 1 and Figs. 4-6 captions, participant/MDM culture Methods and Discussion limitations read. Eleven evaluable blood volunteers and nine evaluable BAL volunteers were distinct cohorts; individual assays used smaller donor subsets. Re-staining cannot fully resolve synthesis/recycling/antibody-degradation effects. Reviewer check required: full supplemental controls and direct intracellular tracking; no therapeutic inference. PLOS, PLOS Pathogens, ISSN 1553-7366/1553-7374. Journal metric: Not verified; official publisher does not display a JIF and no directly accessible Clarivate title record was obtained on 18 December. Third-party figures not substituted.",
+          "access": "partial",
+          "sources": [
+            "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014858",
+            "https://pubmed.ncbi.nlm.nih.gov/43204637/",
+            "https://journals.plos.org/plospathogens/s/journal-information"
+          ]
+        },
+        {
+          "doi": "10.1111/tan.71151",
+          "firstOnline": "2026-12-11",
+          "expiry": "2027-01-22",
+          "category": 5,
+          "section": "HLA pick",
+          "assessment": "Adds traceable conversion from serial MFI patterns to unacceptable antigens and cPRA, whereas prior calculators begin with interpreted unacceptable-antigen lists. Distinct from the previously selected diluted-MFI prediction study. Primary PMC full main text Sections 2-4, Figs. 2-4 captions and Tables 1-2 read: Results explicitly use synthetic sera; prior 2418-candidate delisting cohort is cited context, not a validation cohort for this module. This is a research tool, not an IVD or a clinical risk predictor. Reviewer check required: independent software/output validation, local HLA reference-population and rule compatibility; no delisting recommendation. Wiley, HLA: Immune Response Genetics, ISSN 2059-2302/2059-2310. Journal metric: Not verified; official homepage reports 5.9 but current metric-year page returned 403, so year not assumed from older notes.",
+          "access": "partial",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856617/",
+            "https://onlinelibrary.wiley.com/doi/10.1111/tan.71151",
+            "https://pubmed.ncbi.nlm.nih.gov/43168411/",
+            "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics"
+          ]
+        }
+      ]
     }
   ],
   "waiting": [
@@ -571,7 +637,9 @@
       "sources": [
         "https://link.springer.com/article/10.1186/s12864-026-13481-5"
       ],
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.3389/fgene.2026.1959391",
@@ -582,7 +650,9 @@
       "sources": [
         "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1959391/full"
       ],
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.3390/cells15201914",
@@ -590,7 +660,9 @@
       "expiry": "2026-12-02",
       "category": 3,
       "reason": "Deferred: full publisher text unavailable in this run; avoid overloading antigen-presentation topics; verify methods and first-online publisher record before ranking against the remaining queue.",
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.1111/tan.70966",
@@ -603,7 +675,9 @@
         "https://api.crossref.org/works/10.1111/tan.70966"
       ],
       "checkedAt": "2026-11-13T00:22:02.841Z",
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.3389/fgene.2026.1960786",
@@ -615,7 +689,9 @@
         "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1960786/full"
       ],
       "checkedAt": "2026-11-13T00:22:02.841Z",
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.3389/fgene.2026.1948784",
@@ -627,7 +703,9 @@
         "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1948784/full"
       ],
       "checkedAt": "2026-11-13T00:22:02.841Z",
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.1016/j.celrep.2026.118216",
@@ -639,7 +717,9 @@
         "https://pubmed.ncbi.nlm.nih.gov/42981192/",
         "https://www.sciencedirect.com/science/article/pii/S2211124726012957",
         "https://discovery.dundee.ac.uk/en/publications/ehlastic-reveals-an-extended-canonical-and-non-canonical-hla-e-im/"
-      ]
+      ],
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.1038/s43588-026-01073-y",
@@ -650,7 +730,9 @@
         "https://pubmed.ncbi.nlm.nih.gov/42934405/"
       ],
       "provisionalExpiry": "2026-12-07",
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.1126/sciadv.aef5674",
@@ -660,7 +742,9 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/42962028/"
       ],
-      "provisionalExpiry": "2026-12-11"
+      "provisionalExpiry": "2026-12-11",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.1016/j.jtct.2026.11.008",
@@ -682,7 +766,9 @@
         "https://pubmed.ncbi.nlm.nih.gov/42944636/"
       ],
       "provisionalExpiry": "2026-12-08",
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.1053/j.gastro.2026.09.017",
@@ -693,7 +779,9 @@
         "https://pubmed.ncbi.nlm.nih.gov/42849764/"
       ],
       "provisionalExpiry": "2026-11-19",
-      "status": "expired"
+      "status": "expired",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.1111/tan.71082",
@@ -704,18 +792,6 @@
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/42990099/"
       ]
-    },
-    {
-      "doi": "10.3389/fimmu.2026.1986910",
-      "firstOnline": null,
-      "firstOnlineProvisional": "2026-11-09",
-      "expiry": null,
-      "category": 1,
-      "reason": "Accepted 9 November per publisher, but /full redirects to an abstract-only page saying final formatted article forthcoming. Acceptance is not verified first online of a full article. Defer until complete journal article/date can be checked; temporal validation small and estimates imprecise.",
-      "sources": [
-        "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1986910/abstract"
-      ],
-      "provisionalExpiry": "2026-12-21"
     },
     {
       "doi": "10.1016/j.celrep.2026.118281",
@@ -730,11 +806,11 @@
       "doi": "10.1172/jci.insight.200665",
       "firstOnlineProvisional": "2026-12-01",
       "category": 8,
-      "reason": "PubMed abstract screened, MR1-dependent activation in UC; direct publisher full text 503 and PMC lookup empty. Retain for methods review, including TCR-independent recognition.",
+      "reason": "Publisher abstract and 1 December in-press journal date rechecked; HTML still contains abstract rather than complete Methods/Results. Retain for full-methods review of TCR-independent MR1-dependent activation, not selected.",
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/43117780/"
       ],
-      "checkedAt": "2026-12-04T00:57:16.138Z"
+      "checkedAt": "2026-12-18T04:41:10.281448Z"
     },
     {
       "doi": "10.7554/eLife.105580",
@@ -765,6 +841,29 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817583/"
       ],
       "checkedAt": "2026-12-11T00:28:10.303Z"
+    },
+    {
+      "doi": "10.1038/s41467-026-80115-5",
+      "firstOnline": "2026-12-11",
+      "expiry": "2027-01-22",
+      "category": 5,
+      "reason": "Publisher full main PDF read in part: orthogonal SAB reclassification, 28 discovery/50 validation/60 standard-care recipients with 12-month follow-up. PubMed DOI search returned no record on 18 December, so deferred under PubMed-screened selection rule. Cross-platform discordance alone does not establish nonpathogenicity; limited donor-specific exposures, residual confounding and model label construction require review.",
+      "sources": [
+        "https://www.nature.com/articles/s41467-026-80115-5_reference.pdf"
+      ],
+      "checkedAt": "2026-12-18T04:41:10.281448Z"
+    },
+    {
+      "doi": "10.1111/tan.71129",
+      "firstOnline": "2026-11-28",
+      "expiry": "2027-01-09",
+      "category": 7,
+      "reason": "Publisher journal listing verifies first published 28 November. Detailed PubMed abstract: conditional financial registry growth model, not universal optimum; full Wiley HTML 403 and PMC lookup empty. Retain for assumptions/utilisation/attrition sensitivity audit.",
+      "sources": [
+        "https://onlinelibrary.wiley.com/journal/13990039",
+        "https://pubmed.ncbi.nlm.nih.gov/43106706/"
+      ],
+      "checkedAt": "2026-12-18T04:41:10.281448Z"
     }
   ],
   "screenedOut": [
@@ -808,8 +907,8 @@
     "status": "Full 2026 oral/poster collection not fully accessible; qualitative ten-domain scope retained. No exact percentages or unverified abstract counts used.",
     "countMethod": "Count only individually verified oral/poster abstracts, grouped by primary subject, once full collection accessible; session headings are not abstract counts.",
     "balance": "First live edition: HSCT 1; population genetics 1; diagnostics 1 separate house-journal pick. No artificial quotas; future six-edition balance should prioritize underrepresented categories only among strong eligible candidates.",
-    "lastCheckedAt": "2026-12-11T00:28:10.303Z",
-    "latestAccess": "Publisher full-HTML route again redirects to abstract-only landing page; no complete oral/poster counts verified."
+    "lastCheckedAt": "2026-12-18T04:41:10.281448Z",
+    "latestAccess": "Publisher complete EFI-2026 oral/poster bundle HTML returned 403 on 18 December; qualitative ten-domain grouping retained, no verified conference-category counts claimed."
   },
   "topicBalance": {
     "drafts": [
@@ -886,15 +985,26 @@
           10,
           5
         ]
+      },
+      {
+        "publicationNumber": 7,
+        "internalId": 8,
+        "date": "2026-12-15",
+        "categories": [
+          2,
+          8,
+          5
+        ],
+        "verification": "Actual archive sent text includes Yoshinaga, Yao and Morris; Schiavo absent and excluded from published balance."
       }
     ],
-    "nextPriority": "Maintain six-edition breadth with attention to strong solid-organ, infectious immunogenetics and methods studies; no equal-number quotas and no reduced threshold.",
+    "nextPriority": "Six-edition editorial breadth: attend to strong laboratory diagnostics, reproductive/tolerance and cancer studies while retaining quality thresholds. HLA picks remain separate. No equal-number quotas.",
     "latestDraft": {
-      "id": 8,
+      "id": 9,
       "categories": [
-        5,
-        2,
-        8,
+        1,
+        6,
+        3,
         5
       ]
     }
@@ -915,14 +1025,6 @@
       "source": "https://www.nature.com/sdata/journal-impact",
       "verification": "Publisher indexed metrics checked 13 November 2026",
       "use": "Secondary reach/selectivity context only; no method-quality override."
-    },
-    {
-      "journal": "Frontiers in Immunology",
-      "jif": 7,
-      "year": 2025,
-      "source": "https://www.frontiersin.org/about/impact",
-      "verification": "Publisher JCR 2025 table/year context checked 13 November 2026",
-      "use": "Context only; lack of independent model validation remains explicit."
     },
     {
       "journal": "Blood Advances",
@@ -957,6 +1059,22 @@
       "accessedAt": "2026-12-04T00:56:42.098Z",
       "verification": "Official Wiley page explicitly labels 2025 Journal Impact Factor 5.9; used over conflicting third-party figures.",
       "use": "Context only; no selection or ranking effect."
+    },
+    {
+      "journal": "Frontiers in Immunology",
+      "value": 7.0,
+      "year": 2025,
+      "source": "https://www.frontiersin.org/about/impact",
+      "accessedAt": "2026-12-18T04:41:10.281448Z",
+      "use": "Reviewer context only, no selection/ranking effect or public annotation."
+    },
+    {
+      "journal": "Nature Methods",
+      "value": 28.2,
+      "year": 2025,
+      "source": "https://www.nature.com/nmeth/journal-impact",
+      "accessedAt": "2026-12-18T04:41:10.281448Z",
+      "use": "Reviewer context only, no selection/ranking effect or public annotation."
     }
   ]
 }
