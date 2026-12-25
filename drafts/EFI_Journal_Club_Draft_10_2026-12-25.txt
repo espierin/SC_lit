@@ -1,0 +1,55 @@
+𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛
+Weekly literature highlights for the H&I community
+Edition 9 - 29 December 2026
+
+• 𝐏𝐎𝐏𝐔𝐋𝐀𝐓𝐈𝐎𝐍 𝐈𝐌𝐌𝐔𝐍𝐎𝐆𝐄𝐍𝐄𝐓𝐈𝐂𝐒
+Canalda-Baltrons et al. - Structural variation shapes regulatory and evolutionary diversity at the HLA locus. Cell Reports, 2026;118497.
+Online: 23 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+Across 460 phased assemblies, 13 HLA-DR-DQ structural haplotypes were mapped and associated with HLA expression differences.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It connects HLA gene content with regulatory diversity beyond allele sequences.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Expression associations do not establish causal regulation or clinical effects.
+
+https://doi.org/10.1016/j.celrep.2026.118497
+
+────────────────
+
+• 𝐂𝐀𝐍𝐂𝐄𝐑 𝐈𝐌𝐌𝐔𝐍𝐎𝐆𝐄𝐍𝐄𝐓𝐈𝐂𝐒
+Williams et al. - Brenetafusp, a PRAME-targeting TCR bispecific, in advanced solid tumors: results from dose-escalation cohorts of a phase 1/2 trial. Nature Cancer, 2026.
+Online: 10 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+Among 99 PRAME-positive or unevaluable patients receiving at least 20 micrograms, 11% had partial responses to brenetafusp.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It extends peptide-HLA-directed T-cell redirection to PRAME in human solid tumors.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Uncontrolled dose escalation and post hoc efficacy subsets limit efficacy comparisons.
+
+https://doi.org/10.1038/s43018-026-01283-3
+
+────────────────
+
+From our Journal HLA Immune Response Genetics:
+• 𝐀𝐍𝐓𝐈𝐁𝐎𝐃𝐘 𝐈𝐍𝐓𝐄𝐑𝐏𝐑𝐄𝐓𝐀𝐓𝐈𝐎𝐍
+Lhotte et al. - SAgA, A High Throughput Automated Algorithm Optimising and Standardising the Interpretation of Anti-HLA Antibody Single Antigen Profiles. HLA, 2026;108:e71147.
+Online: 20 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+SAgA agreed with expert DSA assignments in 90.7% of class I and 95.0% of class II positive donor-serogroup comparisons.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It tests explicit antibody interpretation rules against routine sera.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Single-centre, non-blinded expert comparison requires independent laboratory validation.
+
+https://doi.org/10.1111/tan.71147
+
+#EFI #Scientific #Committee #Histocompatibility #Immunogenetics #JournalClub
