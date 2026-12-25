@@ -780,10 +780,101 @@
           }
         }
       ]
+    },
+    {
+      "id": 10,
+      "date": "2026-12-25",
+      "publicationDate": "2026-12-29",
+      "publicationNumber": 9,
+      "status": "draft",
+      "header": "𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛\nWeekly literature highlights for the H&I community\nEdition 9 - 29 December 2026",
+      "items": [
+        {
+          "id": "edition-10-0",
+          "text": "• 𝐏𝐎𝐏𝐔𝐋𝐀𝐓𝐈𝐎𝐍 𝐈𝐌𝐌𝐔𝐍𝐎𝐆𝐄𝐍𝐄𝐓𝐈𝐂𝐒\nCanalda-Baltrons et al. - Structural variation shapes regulatory and evolutionary diversity at the HLA locus. Cell Reports, 2026;118497.\nOnline: 23 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nAcross 460 phased assemblies, 13 HLA-DR-DQ structural haplotypes were mapped and associated with HLA expression differences.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt connects HLA gene content with regulatory diversity beyond allele sequences.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nExpression associations do not establish causal regulation or clinical effects.\n\nhttps://doi.org/10.1016/j.celrep.2026.118497",
+          "doi": "https://doi.org/10.1016/j.celrep.2026.118497",
+          "evidence": {
+            "firstOnline": "2026-12-23",
+            "fullTextStatus": "abstract_only",
+            "finding": "Across 460 phased assemblies, 13 HLA-DR-DQ structural haplotypes were mapped and associated with HLA expression differences.",
+            "limitation": "Expression associations do not establish causal regulation or clinical effects.",
+            "selectionReason": "Adds a structural-haplotype catalogue and expression associations to established HLA sequence diversity. Publisher-supplied PubMed abstract and electronic ArticleDate checked. Reviewer check required: full assembly QC, ancestry sampling, expression models, confounding and supplementary validation; no full-text review claimed. Cell Press/Elsevier, Cell Reports, eISSN 2211-1247. Journal metric: Not verified; publisher metrics inaccessible, third-party values not substituted. January 2027 issue metadata does not reset first-online date.",
+            "checkedAt": "2026-12-25T00:19:06.256190+00:00",
+            "sources": [
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43231581/",
+                "label": "Publisher-supplied PubMed abstract, authors, journal article identity and electronic date 23 December 2026."
+              },
+              {
+                "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01576-7",
+                "label": "Canonical publisher article identified via Crossref PII; full text inaccessible."
+              },
+              {
+                "url": "https://www.cell.com/cell-reports/home",
+                "label": "Official journal metrics lookup inaccessible on 25 December 2026."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-10-1",
+          "text": "• 𝐂𝐀𝐍𝐂𝐄𝐑 𝐈𝐌𝐌𝐔𝐍𝐎𝐆𝐄𝐍𝐄𝐓𝐈𝐂𝐒\nWilliams et al. - Brenetafusp, a PRAME-targeting TCR bispecific, in advanced solid tumors: results from dose-escalation cohorts of a phase 1/2 trial. Nature Cancer, 2026.\nOnline: 10 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nAmong 99 PRAME-positive or unevaluable patients receiving at least 20 micrograms, 11% had partial responses to brenetafusp.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt extends peptide-HLA-directed T-cell redirection to PRAME in human solid tumors.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nUncontrolled dose escalation and post hoc efficacy subsets limit efficacy comparisons.\n\nhttps://doi.org/10.1038/s43018-026-01283-3",
+          "doi": "https://doi.org/10.1038/s43018-026-01283-3",
+          "evidence": {
+            "firstOnline": "2026-12-10",
+            "fullTextStatus": "partial",
+            "finding": "Among 99 PRAME-positive or unevaluable patients receiving at least 20 micrograms, 11% had partial responses to brenetafusp.",
+            "limitation": "Uncontrolled dose escalation and post hoc efficacy subsets limit efficacy comparisons.",
+            "selectionReason": "Beyond prior PRAME in-vitro targeting and tebentafusp platform proof, adds first-in-human PRAME-directed dose-escalation data. Publisher indexed main Introduction, Results safety/antitumour activity and Statistical analysis read; not complete supplements. All 126 treated patients were HLA-A*02:01 positive; 99-patient efficacy subset pooled PRAME-positive and unknown cases after a pharmacodynamic dose threshold. Reviewer check required: complete supplement and independent efficacy assessment. Springer Nature, Nature Cancer, ISSN 2662-1347. JIF contextual only.",
+            "checkedAt": "2026-12-25T00:19:06.256190+00:00",
+            "sources": [
+              {
+                "url": "https://www.nature.com/articles/s43018-026-01283-3",
+                "label": "Primary publisher indexed Introduction, patient population, safety, antitumour Results and Statistical analysis; first published 10 December 2026. Direct PDF unavailable."
+              },
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43167395/",
+                "label": "Publisher abstract and electronic date verified."
+              },
+              {
+                "url": "https://www.nature.com/natcancer/journal-impact",
+                "label": "Nature Cancer JIF 28.0, metric year 2025, official publisher metrics checked 25 December 2026."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-10-2",
+          "text": "From our Journal HLA Immune Response Genetics:\n• 𝐀𝐍𝐓𝐈𝐁𝐎𝐃𝐘 𝐈𝐍𝐓𝐄𝐑𝐏𝐑𝐄𝐓𝐀𝐓𝐈𝐎𝐍\nLhotte et al. - SAgA, A High Throughput Automated Algorithm Optimising and Standardising the Interpretation of Anti-HLA Antibody Single Antigen Profiles. HLA, 2026;108:e71147.\nOnline: 20 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nSAgA agreed with expert DSA assignments in 90.7% of class I and 95.0% of class II positive donor-serogroup comparisons.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt tests explicit antibody interpretation rules against routine sera.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nSingle-centre, non-blinded expert comparison requires independent laboratory validation.\n\nhttps://doi.org/10.1111/tan.71147",
+          "doi": "https://doi.org/10.1111/tan.71147",
+          "evidence": {
+            "firstOnline": "2026-12-20",
+            "fullTextStatus": "partial",
+            "finding": "SAgA agreed with expert DSA assignments in 90.7% of class I and 95.0% of class II positive donor-serogroup comparisons.",
+            "limitation": "Single-centre, non-blinded expert comparison requires independent laboratory validation.",
+            "selectionReason": "Adds routine-serum comparison and targeted adsorption/elution checks, rather than a synthetic cPRA demonstration. PMC main Methods 2.1-2.4, Results 3.3-3.4, Table 1 text, Fig. 2 caption and Discussion limitations read. Experts saw SAgA output; comparator is not independent truth. Repeated sera and donor-serogroup counts are not independent patients. Targeted HLA-DQ checks confirmed 21/22 selected discordant sera, not general sensitivity. Reviewer check required: blinded multicentre/platform validation and local threshold applicability. Wiley, HLA, ISSN 2059-2302/2059-2310.",
+            "checkedAt": "2026-12-25T00:19:06.256190+00:00",
+            "sources": [
+              {
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13890290/",
+                "label": "Primary journal full main text: specified Methods/Results and limitations read; complete supplements not audited. Electronic publication 20 December 2026."
+              },
+              {
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/tan.71147",
+                "label": "Publisher identity and first-online date corroborated by publisher listing and Crossref."
+              },
+              {
+                "url": "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics",
+                "label": "HLA JIF 5.9, metric year 2025; official Wiley metrics checked 25 December 2026."
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "retiredDraftIds": [
     1
   ],
-  "nextInternalId": 10
+  "nextInternalId": 11
 }
