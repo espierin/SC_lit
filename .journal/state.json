@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:41:10.281448Z",
+  "updatedAt": "2026-12-25T00:19:06.256190+00:00",
   "coverage": {
-    "windowStart": "2026-11-06",
-    "windowEnd": "2026-12-18T04:41:10.281448Z",
-    "scope": "42-day PubMed title/metadata screening: broad latest 100, additional most-recent 80, targeted transplant 30, 150 earlier-window summaries, HLA latest 50 and retained waiting-list review. Not a systematic review. Three original main papers and one HLA research-tool article selected; evidence cards identify sections read and required reviewer checks. No preprints.",
+    "windowStart": "2026-11-13",
+    "windowEnd": "2026-12-25T00:19:06.256190+00:00",
+    "scope": "42-day PubMed screening: latest 100 broad summaries, 100 earlier-window summaries, 30 HLA summaries and retained waiting-list eligibility review. Two original main articles and one HLA original selected; not an exhaustive systematic review. Access limitations in evidence cards.",
     "settingsRevision": 10,
-    "schedule": "Friday search 01:00; separate handoff 01:15; Tuesday publication 06:00, Europe/Amsterdam. Unchanged."
+    "schedule": "Friday search 01:00; handoff 01:15; Tuesday publication 06:00 Europe/Amsterdam. Unchanged."
   },
   "retrospectiveExclusions": [
     "10.1038/s41467-026-76184-1",
@@ -625,6 +625,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": 10,
+      "date": "2026-12-25",
+      "publicationDate": "2026-12-29",
+      "publicationNumber": 9,
+      "status": "draft",
+      "selection": [
+        {
+          "doi": "10.1016/j.celrep.2026.118497",
+          "firstOnline": "2026-12-23",
+          "expiry": "2027-02-03",
+          "category": 7,
+          "section": "main",
+          "assessment": "Adds a structural-haplotype catalogue and expression associations to established HLA sequence diversity. Publisher-supplied PubMed abstract and electronic ArticleDate checked. Reviewer check required: full assembly QC, ancestry sampling, expression models, confounding and supplementary validation; no full-text review claimed. Cell Press/Elsevier, Cell Reports, eISSN 2211-1247. Journal metric: Not verified; publisher metrics inaccessible, third-party values not substituted. January 2027 issue metadata does not reset first-online date.",
+          "access": "abstract_only",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/43231581/",
+            "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01576-7",
+            "https://www.cell.com/cell-reports/home"
+          ]
+        },
+        {
+          "doi": "10.1038/s43018-026-01283-3",
+          "firstOnline": "2026-12-10",
+          "expiry": "2027-01-21",
+          "category": 9,
+          "section": "main",
+          "assessment": "Beyond prior PRAME in-vitro targeting and tebentafusp platform proof, adds first-in-human PRAME-directed dose-escalation data. Publisher indexed main Introduction, Results safety/antitumour activity and Statistical analysis read; not complete supplements. All 126 treated patients were HLA-A*02:01 positive; 99-patient efficacy subset pooled PRAME-positive and unknown cases after a pharmacodynamic dose threshold. Reviewer check required: complete supplement and independent efficacy assessment. Springer Nature, Nature Cancer, ISSN 2662-1347. JIF contextual only.",
+          "access": "partial",
+          "sources": [
+            "https://www.nature.com/articles/s43018-026-01283-3",
+            "https://pubmed.ncbi.nlm.nih.gov/43167395/",
+            "https://www.nature.com/natcancer/journal-impact"
+          ]
+        },
+        {
+          "doi": "10.1111/tan.71147",
+          "firstOnline": "2026-12-20",
+          "expiry": "2027-01-31",
+          "category": 5,
+          "section": "HLA pick",
+          "assessment": "Adds routine-serum comparison and targeted adsorption/elution checks, rather than a synthetic cPRA demonstration. PMC main Methods 2.1-2.4, Results 3.3-3.4, Table 1 text, Fig. 2 caption and Discussion limitations read. Experts saw SAgA output; comparator is not independent truth. Repeated sera and donor-serogroup counts are not independent patients. Targeted HLA-DQ checks confirmed 21/22 selected discordant sera, not general sensitivity. Reviewer check required: blinded multicentre/platform validation and local threshold applicability. Wiley, HLA, ISSN 2059-2302/2059-2310.",
+          "access": "partial",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC13890290/",
+            "https://onlinelibrary.wiley.com/doi/10.1111/tan.71147",
+            "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics"
+          ]
+        }
+      ]
     }
   ],
   "waiting": [
@@ -639,7 +690,7 @@
       ],
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.3389/fgene.2026.1959391",
@@ -652,7 +703,7 @@
       ],
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.3390/cells15201914",
@@ -662,7 +713,7 @@
       "reason": "Deferred: full publisher text unavailable in this run; avoid overloading antigen-presentation topics; verify methods and first-online publisher record before ranking against the remaining queue.",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1111/tan.70966",
@@ -677,7 +728,7 @@
       "checkedAt": "2026-11-13T00:22:02.841Z",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.3389/fgene.2026.1960786",
@@ -691,7 +742,7 @@
       "checkedAt": "2026-11-13T00:22:02.841Z",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.3389/fgene.2026.1948784",
@@ -705,7 +756,7 @@
       "checkedAt": "2026-11-13T00:22:02.841Z",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1016/j.celrep.2026.118216",
@@ -719,7 +770,7 @@
         "https://discovery.dundee.ac.uk/en/publications/ehlastic-reveals-an-extended-canonical-and-non-canonical-hla-e-im/"
       ],
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1038/s43588-026-01073-y",
@@ -732,7 +783,7 @@
       "provisionalExpiry": "2026-12-07",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1126/sciadv.aef5674",
@@ -744,7 +795,7 @@
       ],
       "provisionalExpiry": "2026-12-11",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1016/j.jtct.2026.11.008",
@@ -755,7 +806,9 @@
         "https://pubmed.ncbi.nlm.nih.gov/43000101/",
         "https://www.astctjournal.org/inpress"
       ],
-      "provisionalExpiry": "2026-12-20"
+      "provisionalExpiry": "2026-12-20",
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1210/clinem/dgag359",
@@ -768,7 +821,7 @@
       "provisionalExpiry": "2026-12-08",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1053/j.gastro.2026.09.017",
@@ -781,7 +834,7 @@
       "provisionalExpiry": "2026-11-19",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-18T04:41:10.281448Z"
+      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1111/tan.71082",
@@ -847,11 +900,11 @@
       "firstOnline": "2026-12-11",
       "expiry": "2027-01-22",
       "category": 5,
-      "reason": "Publisher full main PDF read in part: orthogonal SAB reclassification, 28 discovery/50 validation/60 standard-care recipients with 12-month follow-up. PubMed DOI search returned no record on 18 December, so deferred under PubMed-screened selection rule. Cross-platform discordance alone does not establish nonpathogenicity; limited donor-specific exposures, residual confounding and model label construction require review.",
+      "reason": "Fresh PubMed DOI search still empty on 25 December; publisher PDF retried, returned 503. Retain prior notes without claiming new full-text access.",
       "sources": [
         "https://www.nature.com/articles/s41467-026-80115-5_reference.pdf"
       ],
-      "checkedAt": "2026-12-18T04:41:10.281448Z"
+      "checkedAt": "2026-12-25T00:19:06.256190+00:00"
     },
     {
       "doi": "10.1111/tan.71129",
@@ -864,6 +917,17 @@
         "https://pubmed.ncbi.nlm.nih.gov/43106706/"
       ],
       "checkedAt": "2026-12-18T04:41:10.281448Z"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag956",
+      "firstOnline": "2026-12-22",
+      "expiry": "2027-02-02",
+      "category": 6,
+      "reason": "Original journal article and first-online date verified; abstract offers no quantitative benchmark detail. Full publisher access blocked and PMC empty. Defer until benchmark/held-out truth data can be reviewed; preprint not selected.",
+      "sources": [
+        "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag956/9273803"
+      ],
+      "checkedAt": "2026-12-25T00:19:06.256190+00:00"
     }
   ],
   "screenedOut": [
@@ -996,15 +1060,26 @@
           5
         ],
         "verification": "Actual archive sent text includes Yoshinaga, Yao and Morris; Schiavo absent and excluded from published balance."
+      },
+      {
+        "publicationNumber": 8,
+        "internalId": 9,
+        "date": "2026-12-22",
+        "categories": [
+          1,
+          6,
+          3,
+          5
+        ],
+        "verification": "Actual sent archive text verified: all three main articles and HLA pick present."
       }
     ],
-    "nextPriority": "Six-edition editorial breadth: attend to strong laboratory diagnostics, reproductive/tolerance and cancer studies while retaining quality thresholds. HLA picks remain separate. No equal-number quotas.",
+    "nextPriority": "Retain six-edition breadth, especially strong non-house laboratory diagnostics, reproductive/tolerance and HSCT studies. No quotas or lowered quality threshold.",
     "latestDraft": {
-      "id": 9,
+      "id": 10,
       "categories": [
-        1,
-        6,
-        3,
+        7,
+        9,
         5
       ]
     }
