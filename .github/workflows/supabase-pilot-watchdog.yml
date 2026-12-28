@@ -1,0 +1,26 @@
+name: Supabase pilot 48 hour watchdog
+on:
+  schedule:
+    - cron: '43 */6 * * *'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Supabase pilot daily database check']
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+  issues: write
+concurrency:
+  group: supabase-pilot-watchdog
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check last real database success and report problems
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 scripts/supabase-pilot-monitor.py watch

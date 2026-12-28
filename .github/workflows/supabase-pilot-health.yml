@@ -1,0 +1,35 @@
+name: Supabase pilot daily database check
+on:
+  schedule:
+    - cron: '15 6,7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: supabase-pilot-health
+  cancel-in-progress: false
+jobs:
+  timing:
+    runs-on: ubuntu-latest
+    outputs:
+      due: ${{ steps.clock.outputs.due }}
+    steps:
+      - id: clock
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = workflow_dispatch ] || [ "$(TZ=Europe/Amsterdam date +%H)" = 08 ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+  database:
+    name: Database probe
+    needs: timing
+    if: needs.timing.outputs.due == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Read all three pilot tables through the Data API
+        env:
+          SUPABASE_PILOT_KEY: ${{ secrets.SUPABASE_PILOT_PUBLISHABLE_KEY }}
+        run: python3 scripts/supabase-pilot-monitor.py probe
