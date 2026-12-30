@@ -1,7 +1,8 @@
 name: Supabase pilot daily database check
 on:
   schedule:
-    - cron: '15 6,7 * * *'
+    - cron: '15 6 * * *'
+    - cron: '15 7 * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,8 +19,15 @@ jobs:
       - id: clock
         env:
           EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
         run: |
-          if [ "$EVENT" = workflow_dispatch ] || [ "$(TZ=Europe/Amsterdam date +%H)" = 08 ]; then
+          # Select the scheduled UTC slot for Amsterdam winter/summer time.
+          # Never skip a valid daily run merely because GitHub started it late.
+          expected="15 7 * * *"
+          if [ "$(TZ=Europe/Amsterdam date +%z)" = +0200 ]; then
+            expected="15 6 * * *"
+          fi
+          if [ "$EVENT" = workflow_dispatch ] || [ "$SCHEDULE" = "$expected" ] || [ "$SCHEDULE" = "15 6,7 * * *" ]; then
             echo "due=true" >> "$GITHUB_OUTPUT"
           fi
   database:
