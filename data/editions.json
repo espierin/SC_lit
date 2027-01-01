@@ -871,10 +871,136 @@
           }
         }
       ]
+    },
+    {
+      "id": 11,
+      "date": "2027-01-01",
+      "publicationDate": "2027-01-05",
+      "publicationNumber": 10,
+      "status": "draft",
+      "header": "𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛\nWeekly literature highlights for the H&I community\nEdition 10 - 5 January 2027",
+      "items": [
+        {
+          "id": "edition-11-0",
+          "text": "• 𝐋𝐀𝐁𝐎𝐑𝐀𝐓𝐎𝐑𝐘 𝐌𝐄𝐓𝐇𝐎𝐃𝐒\nYang et al. - Micro-Integrated Rapid Enrichment Column (MiREC) Enables Low-Loss Immunopeptidome Profiling from Limited Samples. Analytical Chemistry, 2026.\nOnline: 30 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nAt 150 micrograms of protein, MiREC yielded 1.7 to 2.5 times more HLA peptides than tube-based preparation.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIntegrated enrichment could aid small-sample immunopeptidomics.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nCell-line gains need validation in primary tissues.\n\nhttps://doi.org/10.1021/acs.analchem.6c02633",
+          "doi": "https://doi.org/10.1021/acs.analchem.6c02633",
+          "evidence": {
+            "firstOnline": "2026-12-30",
+            "fullTextStatus": "abstract_only",
+            "finding": "At 150 micrograms of protein, MiREC yielded 1.7 to 2.5 times more HLA peptides than tube-based preparation.",
+            "limitation": "Cell-line gains need validation in primary tissues.",
+            "selectionReason": "Adds integrated single-tip immunoprecipitation, capture and cleanup compared with multistep tube preparation; not the first low-input immunopeptidomics workflow. Quantitative contribution verified in publisher-supplied PubMed abstract: HepG2 and Raji HLA-I, Raji HLA-II at 150 micrograms, peptide identifications 1.7-2.5-fold greater, reproducibility analyses without match-between-runs. Binding and immunogenicity are predictions, not functional validation. Reviewer check required: actual Methods, input matching, replicate numbers, identification/FDR controls, batch effects and supplement. Full publisher HTML inaccessible; fresh PMC lookup empty. Primary domain laboratory technology: preparation workflow, not secondary antigen biology or bioinformatics. ACS, Analytical Chemistry, eISSN 1520-6882. Journal metric: Not verified; official metrics inaccessible and current metric year not verified. No full-text review claimed.",
+            "checkedAt": "2027-01-01T00:14:44.784205+00:00",
+            "sources": [
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43256918/",
+                "label": "Publisher-supplied abstract, author/journal identity and electronic ArticleDate 30 December 2026 read."
+              },
+              {
+                "url": "https://pubs.acs.org/ancham/latest-articles",
+                "label": "Official ACS ASAP listing: article identity and publication date 30 December 2026 verified."
+              },
+              {
+                "url": "https://pubs.acs.org/doi/10.1021/acs.analchem.6c02633",
+                "label": "Canonical publisher full text attempted, HTTP 403; no Methods or supplement read."
+              },
+              {
+                "url": "https://pubs.acs.org/journal/ancham",
+                "label": "Official journal metrics lookup attempted 1 January 2027; value and metric year not verified."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-11-1",
+          "text": "• 𝐊𝐈𝐃𝐍𝐄𝐘 𝐀𝐋𝐋𝐎𝐂𝐀𝐓𝐈𝐎𝐍\nde Ferrante et al. - Quantifying HLA match difficulty for equitable kidney allocation. American Journal of Transplantation, 2026.\nOnline: 29 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nIn 18,501 candidates, matchability distinguished transplant access better than mismatch probability.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt accounts for donor scarcity and waiting-list competition.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nRetrospective associations do not establish allocation benefits.\n\nhttps://doi.org/10.1016/j.ajt.2026.12.328",
+          "doi": "https://doi.org/10.1016/j.ajt.2026.12.328",
+          "evidence": {
+            "firstOnline": "2026-12-29",
+            "fullTextStatus": "abstract_only",
+            "finding": "In 18,501 candidates, matchability distinguished transplant access better than mismatch probability.",
+            "limitation": "Retrospective associations do not establish allocation benefits.",
+            "selectionReason": "Adds empirical comparison of MMP, favorably HLA-matched donor frequency and matchability in 18,501 ETKAS candidates enlisted 2010-2023. Beyond known unequal access, addresses linkage disequilibrium, ABO effects, competition and homozygosity. Abstract reports a 10-20% homozygosity disadvantage at equal MMP/FHDF, largely absent at equal matchability; this is stratification, not a tested allocation intervention. Reviewer check required: full Methods, competing events/censoring, country and ABO confounding, validation and policy simulations. Publisher-supplied PubMed abstract and electronic ArticleDate checked; full publisher access blocked and PMC lookup empty. Primary domain solid-organ allocation. Elsevier, American Journal of Transplantation, ISSNs 1600-6135/1600-6143. Journal metric: Not verified; current official value/metric year inaccessible. No full-text review claimed.",
+            "checkedAt": "2027-01-01T00:14:44.784205+00:00",
+            "sources": [
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43254164/",
+                "label": "Complete publisher-supplied abstract, article identity and electronic ArticleDate 29 December 2026 read."
+              },
+              {
+                "url": "https://www.sciencedirect.com/science/article/pii/S1600613526032740",
+                "label": "Publisher article PII confirmed by DOI redirect; full article inaccessible."
+              },
+              {
+                "url": "https://www.amjtransplant.org/",
+                "label": "Official journal metric lookup attempted 1 January 2027; value and metric year not verified."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-11-2",
+          "text": "• 𝐇𝐒𝐂𝐓\nKittisares et al. - Memory CD4+ T cells recognize divergent HLA-DP immunopeptidomes and contribute to leukemia control after allogeneic HCT. Blood, 2026.\nOnline: 17 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nHLA-DP divergence shaped memory CD4+ alloresponses and was associated with relapse-free survival in 59 naïve-T-cell-depleted transplants.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt links peptide editing to graft-versus-leukemia responses.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nSmall cohorts do not establish a donor-selection rule.\n\nhttps://doi.org/10.1182/blood.2026036053",
+          "doi": "https://doi.org/10.1182/blood.2026036053",
+          "evidence": {
+            "firstOnline": "2026-12-17",
+            "fullTextStatus": "abstract_only",
+            "finding": "HLA-DP divergence shaped memory CD4+ alloresponses and was associated with relapse-free survival in 59 naïve-T-cell-depleted transplants.",
+            "limitation": "Small cohorts do not establish a donor-selection rule.",
+            "selectionReason": "Extends established HLA-DP immunopeptidome divergence/alloreactivity work to memory CD4 cells, patient-derived functional recognition and an exploratory clinical association. PubMed abstract read: 34 healthy donors, HLA-DM perturbation in 13, leukemia-cell recognition in 19 unmanipulated HCT recipients and 59 naive-T-cell-depleted trial recipients. The latter is specifically naive-T-cell depletion; not all T cells depleted. Relapse-free survival association is not causal proof or a validated donor rule. Reviewer check required: complete IPD definition, cohort/subgroup denominators, confounder adjustment, multiplicity and supplement. Primary domain HSCT, with antigen presentation secondary only. ASH, Blood, ISSNs 0006-4971/1528-0020. Journal metric: Not verified as a value/year pair; official ASH page gives impact factor 23.9 but an unambiguous JIF metric year was not established. No full-text review claimed.",
+            "checkedAt": "2027-01-01T00:14:44.784205+00:00",
+            "sources": [
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43204498/",
+                "label": "Publisher-supplied complete abstract and electronic ArticleDate read."
+              },
+              {
+                "url": "https://ashpublications.org/Blood/first-edition",
+                "label": "ASH First Edition listing verifies title and 17 December 2026 first-online date."
+              },
+              {
+                "url": "https://ashpublications.org/blood/article/doi/10.1182/blood.2026036053/581877/Memory-CD4-T-cells-recognize-divergent-HLA-DP",
+                "label": "Canonical publisher full text attempted, inaccessible; no Methods or supplement review claimed."
+              },
+              {
+                "url": "https://www.hematology.org/resources/publications",
+                "label": "Official ASH publication metrics checked 1 January 2027; current value/year pair not reliably verified."
+              }
+            ]
+          }
+        },
+        {
+          "id": "edition-11-3",
+          "text": "From our Journal HLA Immune Response Genetics:\n• 𝐇𝐋𝐀 𝐆𝐄𝐍𝐎𝐓𝐘𝐏𝐈𝐍𝐆\nClosa et al. - Nanopore Sequencing for High-Resolution Genotyping of HLA and Other Key Transplant-Related Loci. HLA, 2026;108:e71159.\nOnline: 21 Dec 2026.\n\n𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠\nAmong 62 difficult samples, nanopore sequencing resolved 98.4% versus 93.5% with repeat Illumina sequencing.\n\n𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬\nIt compares long reads with repeat short-read testing.\n\n𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧\nSelected failures and pipeline-specific results limit generalisation.\n\nhttps://doi.org/10.1111/tan.71159",
+          "doi": "https://doi.org/10.1111/tan.71159",
+          "evidence": {
+            "firstOnline": "2026-12-21",
+            "fullTextStatus": "abstract_only",
+            "finding": "Among 62 difficult samples, nanopore sequencing resolved 98.4% versus 93.5% with repeat Illumina sequencing.",
+            "limitation": "Selected failures and pipeline-specific results limit generalisation.",
+            "selectionReason": "Adds targeted comparison in previously problematic samples, beyond generic long-read typing feasibility. Abstract reports initial validation in 92 known samples, followed by 62 selected routine Illumina failures retested on both platforms; most failures resolved on repeat Illumina. ONT P2Solo/NGSEngine and SUP versus HAC were compared. No universal superiority, independent truth for every difficult case or clinical implementation inferred. Reviewer check required: full Methods, independent reference calls, failure definitions, blinding, locus-level concordance, replicates and supplement. Publisher-supplied abstract only; Wiley full HTML blocked and fresh PMC lookup empty. Wiley, HLA, ISSNs 2059-2302/2059-2310. JIF contextual only, never selection/ranking. House-journal article excluded from private topic chart.",
+            "checkedAt": "2027-01-01T00:14:44.784205+00:00",
+            "sources": [
+              {
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43219312/",
+                "label": "Complete publisher-supplied abstract, article identity, volume/article number and electronic publication date read."
+              },
+              {
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/tan.71159",
+                "label": "Wiley first-published date 21 December 2026 verified from publisher listing/abstract; full Methods and supplements inaccessible."
+              },
+              {
+                "url": "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics",
+                "label": "HLA JIF 5.9, metric year 2025; official Wiley metrics checked 1 January 2027."
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "retiredDraftIds": [
     1
   ],
-  "nextInternalId": 11
+  "nextInternalId": 12
 }
