@@ -1,0 +1,72 @@
+𝐄𝐅𝐈’𝐬 𝐒𝐜𝐢𝐞𝐧𝐭𝐢𝐟𝐢𝐜 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐉𝐨𝐮𝐫𝐧𝐚𝐥 𝐂𝐥𝐮𝐛
+Weekly literature highlights for the H&I community
+Edition 10 - 5 January 2027
+
+• 𝐋𝐀𝐁𝐎𝐑𝐀𝐓𝐎𝐑𝐘 𝐌𝐄𝐓𝐇𝐎𝐃𝐒
+Yang et al. - Micro-Integrated Rapid Enrichment Column (MiREC) Enables Low-Loss Immunopeptidome Profiling from Limited Samples. Analytical Chemistry, 2026.
+Online: 30 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+At 150 micrograms of protein, MiREC yielded 1.7 to 2.5 times more HLA peptides than tube-based preparation.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+Integrated enrichment could aid small-sample immunopeptidomics.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Cell-line gains need validation in primary tissues.
+
+https://doi.org/10.1021/acs.analchem.6c02633
+
+────────────────
+
+• 𝐊𝐈𝐃𝐍𝐄𝐘 𝐀𝐋𝐋𝐎𝐂𝐀𝐓𝐈𝐎𝐍
+de Ferrante et al. - Quantifying HLA match difficulty for equitable kidney allocation. American Journal of Transplantation, 2026.
+Online: 29 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+In 18,501 candidates, matchability distinguished transplant access better than mismatch probability.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It accounts for donor scarcity and waiting-list competition.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Retrospective associations do not establish allocation benefits.
+
+https://doi.org/10.1016/j.ajt.2026.12.328
+
+────────────────
+
+• 𝐇𝐒𝐂𝐓
+Kittisares et al. - Memory CD4+ T cells recognize divergent HLA-DP immunopeptidomes and contribute to leukemia control after allogeneic HCT. Blood, 2026.
+Online: 17 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+HLA-DP divergence shaped memory CD4+ alloresponses and was associated with relapse-free survival in 59 naïve-T-cell-depleted transplants.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It links peptide editing to graft-versus-leukemia responses.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Small cohorts do not establish a donor-selection rule.
+
+https://doi.org/10.1182/blood.2026036053
+
+────────────────
+
+From our Journal HLA Immune Response Genetics:
+• 𝐇𝐋𝐀 𝐆𝐄𝐍𝐎𝐓𝐘𝐏𝐈𝐍𝐆
+Closa et al. - Nanopore Sequencing for High-Resolution Genotyping of HLA and Other Key Transplant-Related Loci. HLA, 2026;108:e71159.
+Online: 21 Dec 2026.
+
+𝐊𝐞𝐲 𝐟𝐢𝐧𝐝𝐢𝐧𝐠
+Among 62 difficult samples, nanopore sequencing resolved 98.4% versus 93.5% with repeat Illumina sequencing.
+
+𝐖𝐡𝐲 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬
+It compares long reads with repeat short-read testing.
+
+𝐊𝐞𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧
+Selected failures and pipeline-specific results limit generalisation.
+
+https://doi.org/10.1111/tan.71159
+
+#EFI #Scientific #Committee #Histocompatibility #Immunogenetics #JournalClub
