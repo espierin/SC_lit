@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T00:19:06.256190+00:00",
+  "updatedAt": "2027-01-01T00:14:44.784205+00:00",
   "coverage": {
-    "windowStart": "2026-11-13",
-    "windowEnd": "2026-12-25T00:19:06.256190+00:00",
-    "scope": "42-day PubMed screening: latest 100 broad summaries, 100 earlier-window summaries, 30 HLA summaries and retained waiting-list eligibility review. Two original main articles and one HLA original selected; not an exhaustive systematic review. Access limitations in evidence cards.",
+    "windowStart": "2026-11-20",
+    "windowEnd": "2027-01-01T00:14:44.784205+00:00",
+    "scope": "42-day PubMed screening: latest 100 broad summaries, 100 earlier-window summaries, 30 HLA summaries and retained waiting-list eligibility review. Three original main articles and one HLA original selected; not an exhaustive systematic review. All four abstracts verified; complete Methods/supplements inaccessible, specific reviewer checks in evidence.",
     "settingsRevision": 10,
     "schedule": "Friday search 01:00; handoff 01:15; Tuesday publication 06:00 Europe/Amsterdam. Unchanged."
   },
@@ -676,6 +676,73 @@
           ]
         }
       ]
+    },
+    {
+      "id": 11,
+      "date": "2027-01-01",
+      "publicationDate": "2027-01-05",
+      "publicationNumber": 10,
+      "status": "draft",
+      "selection": [
+        {
+          "doi": "10.1021/acs.analchem.6c02633",
+          "firstOnline": "2026-12-30",
+          "expiry": "2027-02-10",
+          "category": 5,
+          "section": "main",
+          "assessment": "Adds integrated single-tip immunoprecipitation, capture and cleanup compared with multistep tube preparation; not the first low-input immunopeptidomics workflow. Quantitative contribution verified in publisher-supplied PubMed abstract: HepG2 and Raji HLA-I, Raji HLA-II at 150 micrograms, peptide identifications 1.7-2.5-fold greater, reproducibility analyses without match-between-runs. Binding and immunogenicity are predictions, not functional validation. Reviewer check required: actual Methods, input matching, replicate numbers, identification/FDR controls, batch effects and supplement. Full publisher HTML inaccessible; fresh PMC lookup empty. Primary domain laboratory technology: preparation workflow, not secondary antigen biology or bioinformatics. ACS, Analytical Chemistry, eISSN 1520-6882. Journal metric: Not verified; official metrics inaccessible and current metric year not verified. No full-text review claimed.",
+          "access": "abstract_only",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/43256918/",
+            "https://pubs.acs.org/ancham/latest-articles",
+            "https://pubs.acs.org/doi/10.1021/acs.analchem.6c02633",
+            "https://pubs.acs.org/journal/ancham"
+          ]
+        },
+        {
+          "doi": "10.1016/j.ajt.2026.12.328",
+          "firstOnline": "2026-12-29",
+          "expiry": "2027-02-09",
+          "category": 1,
+          "section": "main",
+          "assessment": "Adds empirical comparison of MMP, favorably HLA-matched donor frequency and matchability in 18,501 ETKAS candidates enlisted 2010-2023. Beyond known unequal access, addresses linkage disequilibrium, ABO effects, competition and homozygosity. Abstract reports a 10-20% homozygosity disadvantage at equal MMP/FHDF, largely absent at equal matchability; this is stratification, not a tested allocation intervention. Reviewer check required: full Methods, competing events/censoring, country and ABO confounding, validation and policy simulations. Publisher-supplied PubMed abstract and electronic ArticleDate checked; full publisher access blocked and PMC lookup empty. Primary domain solid-organ allocation. Elsevier, American Journal of Transplantation, ISSNs 1600-6135/1600-6143. Journal metric: Not verified; current official value/metric year inaccessible. No full-text review claimed.",
+          "access": "abstract_only",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/43254164/",
+            "https://www.sciencedirect.com/science/article/pii/S1600613526032740",
+            "https://www.amjtransplant.org/"
+          ]
+        },
+        {
+          "doi": "10.1182/blood.2026036053",
+          "firstOnline": "2026-12-17",
+          "expiry": "2027-01-28",
+          "category": 2,
+          "section": "main",
+          "assessment": "Extends established HLA-DP immunopeptidome divergence/alloreactivity work to memory CD4 cells, patient-derived functional recognition and an exploratory clinical association. PubMed abstract read: 34 healthy donors, HLA-DM perturbation in 13, leukemia-cell recognition in 19 unmanipulated HCT recipients and 59 naive-T-cell-depleted trial recipients. The latter is specifically naive-T-cell depletion; not all T cells depleted. Relapse-free survival association is not causal proof or a validated donor rule. Reviewer check required: complete IPD definition, cohort/subgroup denominators, confounder adjustment, multiplicity and supplement. Primary domain HSCT, with antigen presentation secondary only. ASH, Blood, ISSNs 0006-4971/1528-0020. Journal metric: Not verified as a value/year pair; official ASH page gives impact factor 23.9 but an unambiguous JIF metric year was not established. No full-text review claimed.",
+          "access": "abstract_only",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/43204498/",
+            "https://ashpublications.org/Blood/first-edition",
+            "https://ashpublications.org/blood/article/doi/10.1182/blood.2026036053/581877/Memory-CD4-T-cells-recognize-divergent-HLA-DP",
+            "https://www.hematology.org/resources/publications"
+          ]
+        },
+        {
+          "doi": "10.1111/tan.71159",
+          "firstOnline": "2026-12-21",
+          "expiry": "2027-02-01",
+          "category": 5,
+          "section": "HLA pick",
+          "assessment": "Adds targeted comparison in previously problematic samples, beyond generic long-read typing feasibility. Abstract reports initial validation in 92 known samples, followed by 62 selected routine Illumina failures retested on both platforms; most failures resolved on repeat Illumina. ONT P2Solo/NGSEngine and SUP versus HAC were compared. No universal superiority, independent truth for every difficult case or clinical implementation inferred. Reviewer check required: full Methods, independent reference calls, failure definitions, blinding, locus-level concordance, replicates and supplement. Publisher-supplied abstract only; Wiley full HTML blocked and fresh PMC lookup empty. Wiley, HLA, ISSNs 2059-2302/2059-2310. JIF contextual only, never selection/ranking. House-journal article excluded from private topic chart.",
+          "access": "abstract_only",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/43219312/",
+            "https://onlinelibrary.wiley.com/doi/10.1111/tan.71159",
+            "https://onlinelibrary.wiley.com/journal/20592310/journal-metrics"
+          ]
+        }
+      ]
     }
   ],
   "waiting": [
@@ -690,7 +757,7 @@
       ],
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.3389/fgene.2026.1959391",
@@ -703,7 +770,7 @@
       ],
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.3390/cells15201914",
@@ -713,7 +780,7 @@
       "reason": "Deferred: full publisher text unavailable in this run; avoid overloading antigen-presentation topics; verify methods and first-online publisher record before ranking against the remaining queue.",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1111/tan.70966",
@@ -728,7 +795,7 @@
       "checkedAt": "2026-11-13T00:22:02.841Z",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.3389/fgene.2026.1960786",
@@ -742,7 +809,7 @@
       "checkedAt": "2026-11-13T00:22:02.841Z",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.3389/fgene.2026.1948784",
@@ -756,7 +823,7 @@
       "checkedAt": "2026-11-13T00:22:02.841Z",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1016/j.celrep.2026.118216",
@@ -770,7 +837,7 @@
         "https://discovery.dundee.ac.uk/en/publications/ehlastic-reveals-an-extended-canonical-and-non-canonical-hla-e-im/"
       ],
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1038/s43588-026-01073-y",
@@ -783,7 +850,7 @@
       "provisionalExpiry": "2026-12-07",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1126/sciadv.aef5674",
@@ -795,7 +862,7 @@
       ],
       "provisionalExpiry": "2026-12-11",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1016/j.jtct.2026.11.008",
@@ -808,7 +875,7 @@
       ],
       "provisionalExpiry": "2026-12-20",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1210/clinem/dgag359",
@@ -821,7 +888,7 @@
       "provisionalExpiry": "2026-12-08",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1053/j.gastro.2026.09.017",
@@ -834,7 +901,7 @@
       "provisionalExpiry": "2026-11-19",
       "status": "expired",
       "eligibilityStatus": "expired",
-      "eligibilityCheckedAt": "2026-12-25T00:19:06.256190+00:00"
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1111/tan.71082",
@@ -853,7 +920,9 @@
       "reason": "New HLA-DP/CMV study. PubMed electronic date and abstract screened; exact publisher online metadata and full methods need verification. Publisher DOI resolved to PII S2211124726013604 but access 403.",
       "sources": [
         "https://pubmed.ncbi.nlm.nih.gov/43038104/"
-      ]
+      ],
+      "eligibilityStatus": "expired",
+      "eligibilityCheckedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1172/jci.insight.200665",
@@ -900,11 +969,11 @@
       "firstOnline": "2026-12-11",
       "expiry": "2027-01-22",
       "category": 5,
-      "reason": "Fresh PubMed DOI search still empty on 25 December; publisher PDF retried, returned 503. Retain prior notes without claiming new full-text access.",
+      "reason": "Fresh PubMed DOI search remains empty on 1 January; PMC lookup empty. Retain prior notes without claiming new full-text access; not selected because PubMed screening requirement not met.",
       "sources": [
         "https://www.nature.com/articles/s41467-026-80115-5_reference.pdf"
       ],
-      "checkedAt": "2026-12-25T00:19:06.256190+00:00"
+      "checkedAt": "2027-01-01T00:14:44.784205+00:00"
     },
     {
       "doi": "10.1111/tan.71129",
@@ -923,11 +992,34 @@
       "firstOnline": "2026-12-22",
       "expiry": "2027-02-02",
       "category": 6,
-      "reason": "Original journal article and first-online date verified; abstract offers no quantitative benchmark detail. Full publisher access blocked and PMC empty. Defer until benchmark/held-out truth data can be reviewed; preprint not selected.",
+      "reason": "Fresh PMC lookup empty on 1 January. Retain original journal candidate for quantitative benchmark/held-out truth review; no preprint selected.",
       "sources": [
         "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag956/9273803"
       ],
-      "checkedAt": "2026-12-25T00:19:06.256190+00:00"
+      "checkedAt": "2027-01-01T00:14:44.784205+00:00"
+    },
+    {
+      "doi": "10.1111/iji.70084",
+      "firstOnline": "2026-12-31",
+      "expiry": "2027-02-11",
+      "category": 5,
+      "reason": "UK cRF calculator audit, PMID 43259579: abstract reports 942,414 daily records and incomplete donor HLA-DP typing. Retain for full-method audit and comparison with allocation metrics; no duplicated allocation slot forced.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43259579/"
+      ],
+      "checkedAt": "2027-01-01T00:14:44.784205+00:00"
+    },
+    {
+      "doi": "10.3389/fmolb.2026.1982538",
+      "firstOnline": "2026-12-14",
+      "expiry": "2027-01-25",
+      "category": 3,
+      "reason": "PubMed abstract and publisher abstract/Figure 1 caption screened; HTML accessible but complete Methods/Results not read. Single yellow-fever TCR context and limited functional variant-pair testing; defer full audit and incremental breadth comparison.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43249524/",
+        "https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2026.1982538/full"
+      ],
+      "checkedAt": "2027-01-01T00:14:44.784205+00:00"
     }
   ],
   "screenedOut": [
@@ -1072,14 +1164,26 @@
           5
         ],
         "verification": "Actual sent archive text verified: all three main articles and HLA pick present."
+      },
+      {
+        "publicationNumber": 9,
+        "internalId": 10,
+        "date": "2026-12-29",
+        "categories": [
+          7,
+          9,
+          5
+        ],
+        "verification": "Actual sent archive text verified: two main articles and HLA pick present."
       }
     ],
-    "nextPriority": "Retain six-edition breadth, especially strong non-house laboratory diagnostics, reproductive/tolerance and HSCT studies. No quotas or lowered quality threshold.",
+    "nextPriority": "Retain six-edition breadth, especially strong NK/KIR, reproductive/tolerance and non-house laboratory studies where eligible. No quotas or lowered quality threshold.",
     "latestDraft": {
-      "id": 10,
+      "id": 11,
       "categories": [
-        7,
-        9,
+        5,
+        1,
+        2,
         5
       ]
     }
